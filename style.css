@@ -39,8 +39,9 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 
 main { max-width: 1360px; margin: auto; padding: 0 20px 72px; min-height: 80vh; }
 .attente { padding: 120px 0; text-align: center; color: var(--doux); }
-.photo { background: var(--photo); border-radius: var(--rayon); display: grid; place-items: center; overflow: hidden; aspect-ratio: 1; color: #6a6a70; font-size: .875rem; text-align: center; }
+.photo { background: var(--photo); border-radius: var(--rayon); display: grid; grid-template: 100% / 100%; place-items: center; overflow: hidden; aspect-ratio: 1; color: #6a6a70; font-size: .875rem; text-align: center; }
 .photo img { width: 100%; height: 100%; object-fit: contain; padding: 9%; mix-blend-mode: multiply; }
+.photo img[src*="bluebrixx.com"] { padding: 0; } /* ces photos ont déjà leur marge et un fond gris */
 
 .une { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(24px, 5vw, 72px); align-items: center; padding: 40px 0 56px; }
 .une > div:first-child > p { margin: 16px 0 24px; font-size: 1.125rem; color: var(--doux); max-width: 46ch; }
