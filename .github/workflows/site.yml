@@ -9,10 +9,10 @@ jobs:
   site:
     runs-on: ubuntu-latest
     timeout-minutes: 90
-    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
+    outputs: { fichier: 'site-${{ github.run_attempt }}' }
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - run: node --test
       - name: Télécharger le catalogue et les inventaires Rebrickable
@@ -31,6 +31,13 @@ jobs:
           git diff --cached --quiet || { git commit -m "Prix du $(date +%F)"; git push; }
       - run: node outils/pieces.mjs /tmp/rb
       - run: mkdir _site && cp -r index.html style.css app.js recherche.mjs donnees _site/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
+        with: { name: 'site-${{ github.run_attempt }}' }
+  publier: # étape à part : lancée juste après l'envoi, la publication ne trouvait pas toujours le fichier
+    needs: site
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.pages.outputs.page_url }}' }
+    steps:
       - id: pages
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        with: { artifact_name: '${{ needs.site.outputs.fichier }}' }
