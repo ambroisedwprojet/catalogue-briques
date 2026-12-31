@@ -1,4 +1,4 @@
-import { NIVEAUX, TRIS, UNIVERS, chercher, comprendre, difficulte, prixMin, prixPiece, remise, similaires } from './recherche.mjs';
+import { casier, listesPab, NIVEAUX, TRIS, UNIVERS, chercher, comprendre, difficulte, prixMin, prixPiece, remise, similaires } from './recherche.mjs';
 
 const $ = s => document.querySelector(s), main = $('#contenu');
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -9,6 +9,10 @@ const jour = d => new Date(d + 'T12:00').toLocaleDateString('fr-FR', { day: 'num
 const icone = n => `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const PAYS = { 'LEGO.com': 'Livré en France', 'Alternate.fr': 'Boutique en français', BlueBrixx: 'Expédié d’Allemagne', freakware: 'Expédié d’Allemagne', Steingemachtes: 'Expédié d’Allemagne', Brixies: 'Expédié d’Allemagne' };
 const SITES = { LEGO: 'https://www.lego.com/fr-fr', COBI: 'https://cobi.com/', CaDA: 'https://www.instagram.com/cada.toys/', Lumibricks: 'https://www.lumibricks.com/', Pantasy: 'https://pantasy.com/', MEGA: 'https://shop.mattel.com/', 'Mattel Brick Shop': 'https://shop.mattel.com/', iambrick: 'https://iambrick.com/', Brixies: 'https://brixies.de/', BlueBrixx: 'https://www.bluebrixx.com/fr/', Reobrix: 'https://reobrix.com/' };
+
+// Trustpilot refuse la lecture automatique et interdit d'afficher ses notes sans contrat : on ouvre donc sa page. Sans page connue, on ouvre sa recherche.
+const TRUSTPILOT = { 'LEGO.com': 'review/www.lego.com', 'Alternate.fr': 'review/alternate.fr', BlueBrixx: 'review/www.bluebrixx.com', freakware: 'review/www.freakware.de', Steingemachtes: 'search?query=steingemachtes.de', Brixies: 'search?query=brixies.de' };
+const avisBoutique = b => TRUSTPILOT[b] ? `<a class="tp" href="https://fr.trustpilot.com/${TRUSTPILOT[b]}" target="_blank" rel="noopener" aria-label="Avis Trustpilot sur ${e(b)}">Avis Trustpilot${icone('sortie')}</a>` : '';
 
 let memoire = {}; // avis, vitrine et souhaits du visiteur, dans son navigateur
 try { memoire = JSON.parse(localStorage.brickers ?? '{}'); } catch {}
@@ -111,12 +115,35 @@ function fiche(id) {
     <dl class="faits">${[['Pièces', s.p && nb(s.p)], ['Difficulté estimée', niveau(s)], ['Montage, environ', heures && (heures < 1 ? 'moins d’1 h' : `${Math.round(heures)} h`)], ['Âge conseillé', s.g && e(s.g.replace('+', ' ans et plus'))], ['Année', s.a], ['Prix par pièce', isFinite(prixPiece(s)) && `${(prixPiece(s) * 100).toFixed(1).replace('.', ',')} centimes`], ['Univers', e(s.c)]].filter(x => x[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
     <div class="actions"><button type="button" class="coeur" data-souhait="${e(id)}" aria-pressed="${!!moi(id).souhait}">${icone('coeur')}Souhait</button><button type="button" data-possede="${e(id)}" aria-pressed="${!!moi(id).possede}">${moi(id).possede ? 'Dans ma vitrine' : 'Je l’ai'}</button><label class="petit" style="display:flex;align-items:center;gap:8px;padding:0 8px"><input type="checkbox" data-comparer="${e(id)}" ${comparer.includes(id) ? 'checked' : ''}>Comparer</label></div>
     <section class="bloc"><h2>Comparer les prix</h2>${offres.length > 1 ? `<p class="eco">${euros(ecart(s))} d’économie entre la boutique la moins chère et la plus chère</p>` : `<p class="doux">${offres.length ? 'Une seule boutique suivie propose ce set.' : 'Aucun prix relevé pour ce set.'}</p>`}
-      <ol class="offres">${s.o.map(o => `<li><div><strong>${e(o[0])}</strong><small>${[PAYS[o[0]], o[1] ? (o[3] ? 'En stock' : 'Stock à vérifier') : ''].filter(Boolean).join(' · ')}</small></div><div class="montant num">${euros(o[1])}${o[1] > p ? `<small>+ ${euros(o[1] - p)}</small>` : ''}</div><a class="${o === s.o[0] ? 'plein' : ''}" href="${lienSur(o[2])}" target="_blank" rel="noopener noreferrer">Voir l’offre${icone('sortie')}</a></li>`).join('')}</ol>
+      <ol class="offres">${s.o.map(o => `<li><div><strong>${e(o[0])}</strong><small>${[PAYS[o[0]], o[1] ? (o[3] ? 'En stock' : 'Stock à vérifier') : ''].filter(Boolean).join(' · ')}</small>${avisBoutique(o[0])}</div><div class="montant num">${euros(o[1])}${o[1] > p ? `<small>+ ${euros(o[1] - p)}</small>` : ''}</div><a class="${o === s.o[0] ? 'plein' : ''}" href="${lienSur(o[2])}" target="_blank" rel="noopener noreferrer">Voir l’offre${icone('sortie')}</a></li>`).join('')}</ol>
       <p class="petit doux">Prix relevés le ${jour(dateReleve)}, hors livraison. Chercher ailleurs, sans prix relevé :</p><div class="ailleurs"><a href="https://www.idealo.fr/prechcat.html?q=${q}" target="_blank" rel="noopener">idealo</a><a href="https://www.amazon.fr/s?k=${q}" target="_blank" rel="noopener">Amazon</a><a href="https://www.ebay.fr/sch/i.html?_nkw=${q}" target="_blank" rel="noopener">eBay</a>${s.b === 'LEGO' ? `<a href="https://www.bricklink.com/v2/search.page?q=${encodeURIComponent(s.ref)}" target="_blank" rel="noopener">BrickLink</a>` : ''}</div></section>
     ${offres.length ? `<section class="bloc"><h2>Évolution du prix</h2>${courbe(id)}</section>` : ''}
+    ${s.b === 'LEGO' ? '<section class="bloc" id="pieces"><h2>Acheter les pièces à l’unité</h2><p class="doux">Chargement de la liste…</p></section>' : ''}
     <section class="bloc"><h2>Notice de montage</h2>${notice(s)}</section>
     <section class="bloc"><h2>Votre avis</h2><p class="petit doux">Enregistré dans ce navigateur, visible par vous seul.</p><div id="noter">${noter(id)}</div><textarea id="avis" data-id="${e(id)}" aria-label="Votre commentaire" placeholder="Montage, solidité, autocollants…">${e(moi(id).avis)}</textarea></section>
   </div></article><div class="suite-fiche">${rail(s.b === 'LEGO' ? 'Alternatives d’autres marques' : 'Sets proches d’autres marques', similaires(sets, s, 10))}</div>`;
+  if (s.b === 'LEGO') afficherPieces(s);
+}
+
+// Liste des pièces : Brick Owl prépare le panier depuis sa page du set, Pick a Brick le remplit depuis un fichier.
+let couleurs, listes = [];
+async function afficherPieces(s) {
+  const zone = $('#pieces'); let pieces, noms;
+  try {
+    const lire = async f => { const r = await fetch(`donnees/pieces/${f}.json`); if (!r.ok) throw new Error(f); return r.json(); };
+    const [c, k] = await Promise.all([lire(casier(s.ref)), couleurs ?? lire('couleurs')]); couleurs = k; pieces = c.sets[s.ref]; noms = c.noms;
+  } catch { zone.lastElementChild.textContent = 'La liste des pièces n’a pas pu être chargée. Vérifiez la connexion, puis rouvrez cette page.'; return; }
+  if (!zone.isConnected) return;
+  const rebrickable = `<a href="https://rebrickable.com/sets/${encodeURIComponent(s.ref)}-1/" target="_blank" rel="noopener">Voir ce set et ses modèles alternatifs sur Rebrickable</a>`;
+  if (!pieces) { zone.lastElementChild.innerHTML = `Rebrickable n’a pas encore l’inventaire de ce set. ${rebrickable}`; return; }
+  listes = listesPab(pieces); const sans = pieces.filter(p => !p[0]).length, base = 'https://cdn.rebrickable.com/media/parts/';
+  zone.innerHTML = `<h2>Acheter les pièces à l’unité</h2><p class="doux">${nb(pieces.reduce((t, p) => t + p[3], 0))} pièces de ${nb(pieces.length)} sortes, figurines comprises.</p>
+    <ul class="paniers">
+      <li><strong>Brick Owl</strong><p class="doux">Neuf et occasion : le meilleur choix pour un set retiré. Ouvrez l’inventaire du set, puis « Acheter des pièces » pour tout commander d’un coup. Compte gratuit demandé.</p><a class="plein" href="https://www.brickowl.com/search/catalog?query=${encodeURIComponent(s.ref)}-1&amp;jump=1&amp;cat=3&amp;utm_source=brickers" target="_blank" rel="noopener">Ouvrir sur Brick Owl${icone('sortie')}</a></li>
+      ${listes.length ? `<li><strong>LEGO Pick a Brick</strong><p class="doux">Pièces neuves LEGO. Téléchargez la liste, puis « Envoyer la liste » sur LEGO.com : votre panier se remplit.${listes.length > 1 ? ` LEGO accepte 200 sortes par envoi, d’où ${listes.length} fichiers.` : ''}${sans ? ` ${nb(sans)} sorte${sans > 1 ? 's' : ''} sans référence LEGO n’y ${sans > 1 ? 'figurent' : 'figure'} pas.` : ''} Les pièces arrêtées manqueront.</p><div class="actions">${listes.map((_, i) => `<button type="button" data-liste="${i}" data-ref="${e(s.ref)}">Télécharger la liste${listes.length > 1 ? ` ${i + 1}` : ''}</button>`).join('')}<a href="https://www.lego.com/fr-fr/pick-and-build/pick-a-brick" target="_blank" rel="noopener">Ouvrir Pick a Brick${icone('sortie')}</a></div></li>` : ''}
+    </ul>
+    <details><summary>Voir les ${nb(pieces.length)} sortes de pièces</summary><ul class="pieces">${pieces.map(([el, part, coul, qte, img]) => `<li><img src="${e(img ? base + img : `${base}elements/${el}.jpg`)}" alt="" loading="lazy" width="56" height="56"><div><span lang="en">${e(noms[part])}</span><small class="doux"><i style="background:#${e(couleurs[coul]?.[1] ?? '888')}"></i><span lang="en">${e(couleurs[coul]?.[0])}</span> · ${el || e(part)}</small></div><b class="num">${nb(qte)} ×</b></li>`).join('')}</ul></details>
+    <p class="petit doux">Inventaire Rebrickable, noms en anglais. ${rebrickable}</p>`;
 }
 
 function pageMarques() {
@@ -218,6 +245,7 @@ document.addEventListener('click', ev => {
   else if (d.voir) voir(JSON.parse(d.voir));
   else if (d.demande) demander(d.demande);
   else if (d.retirer) { const k = d.retirer; if (Array.isArray(filtres[k]) && k !== 'sauf') filtres[k] = filtres[k].filter(v => String(v) !== d.valeur); else delete filtres[k]; if (k === 'q') $('#q').value = ''; catalogue(); }
+  else if (d.liste) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([listes[d.liste]], { type: 'text/csv' })); a.download = `pieces-${d.ref}${listes.length > 1 ? `-${+d.liste + 1}` : ''}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e4); }
   else if ('effacer' in d) voir({});
   else if ('plus' in d) { visibles += 48; resultats(); }
   else if ('anciens' in d) { b.textContent = 'Chargement…'; chargerAnciens().then(ok => ok && catalogue()); }

@@ -15,19 +15,21 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node --test
+      - name: Télécharger le catalogue et les inventaires Rebrickable
+        run: |
+          mkdir -p /tmp/rb && cd /tmp/rb
+          for f in sets themes inventories inventory_parts inventory_minifigs parts colors elements; do curl -fsSLO --retry 3 "https://cdn.rebrickable.com/media/downloads/$f.csv.gz"; done
+          gunzip -f *.gz
       - name: Relever les prix, les nouveaux sets et les notices
         if: github.event_name != 'push'
         run: |
           node outils/collecter.mjs
-          mkdir -p /tmp/rb && cd /tmp/rb
-          curl -fsSLO https://cdn.rebrickable.com/media/downloads/sets.csv.gz
-          curl -fsSLO https://cdn.rebrickable.com/media/downloads/themes.csv.gz
-          gunzip -f *.gz && cd "$GITHUB_WORKSPACE"
           node outils/assembler.mjs /tmp/rb
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add donnees outils/brut
           git diff --cached --quiet || { git commit -m "Prix du $(date +%F)"; git push; }
+      - run: node outils/pieces.mjs /tmp/rb
       - run: mkdir _site && cp -r index.html style.css app.js recherche.mjs donnees _site/
       - uses: actions/upload-pages-artifact@v3
       - id: pages

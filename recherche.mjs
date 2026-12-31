@@ -127,3 +127,10 @@ export function comprendre(phrase, marques, sets = []) {
   return { filtres: f, dit };
 }
 const GENERIQUES = /^(voitures?|car|auto|avions?|bateaux?|navires?|trains?|espace|fleurs?|plantes?|animaux|animal|militaire|chars?|architecture|batiments?|maisons?|ville|chateaux?|medieval\w*|pirates?|camions?|vehicules?|engins?|films?|video)$/;
+
+// Pièces : numéro du fichier qui contient un set, et listes au format de Pick a Brick (200 sortes et 999 exemplaires au maximum).
+export const casier = ref => { let h = 0; for (const c of String(ref)) h = (h * 31 + c.charCodeAt(0)) % 512; return h; };
+export function listesPab(pieces) {
+  const l = pieces.filter(p => p[0]).map(p => `${p[0]},${Math.min(p[3], 999)}`);
+  return Array.from({ length: Math.ceil(l.length / 200) }, (_, i) => ['elementId,quantity', ...l.slice(i * 200, i * 200 + 200)].join('\r\n'));
+}

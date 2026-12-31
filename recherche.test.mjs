@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { chercher, comprendre, difficulte, prixMin, remise, similaires, univers } from './recherche.mjs';
+import { casier, listesPab, chercher, comprendre, difficulte, prixMin, remise, similaires, univers } from './recherche.mjs';
 const S = (b, ref, n, prix, p, plus = {}) => ({ b, ref, n, t: '', c: univers(n), p, o: prix.map((x, i) => ['b' + i, x, '', 1, plus.normal]), ...plus });
 const sets = [S('LEGO', '75313', 'AT-AT Star Wars', [850, 700], 6785, { r: 4.8, g: '18+', normal: 850 }), S('LEGO', '42143', 'Ferrari Daytona', [400], 3778, { r: 4.5, g: '18+' }), S('CaDA', 'C61505W', 'Voiture de course', [40], 900, { g: '8+' }), S('Mould King', '13166', 'Star Wars alternative', [], 6000)];
 const M = ['LEGO', 'CaDA', 'Mould King'];
@@ -14,3 +14,8 @@ test('alternative à un set', () => assert.equal(comprendre('une alternative au 
 test('similaires : autre marque', () => assert.ok(similaires(sets, sets[1]).every(s => s.b !== 'LEGO')));
 test('difficulté', () => { assert.equal(difficulte({ p: 6785, g: '18+', t: '', b: 'LEGO' }), 5); assert.equal(difficulte({ p: 60, g: '1½+', t: 'DUPLO', b: 'LEGO' }), 1); assert.equal(difficulte({ t: '', b: 'x' }), 0); assert.deepEqual(comprendre('un set facile pour débuter', M).filtres.niveaux, [1, 2]); });
 test('âge : ni trop dur ni trop bébé', () => { const l = [S('LEGO', '1', 'a', [9], 20, { g: '1½+' }), S('LEGO', '2', 'b', [9], 200, { g: '7+' }), S('LEGO', '3', 'c', [9], 900, { g: '12+' })]; assert.deepEqual(chercher(l, { age: 8 }), [l[1]]); });
+test('liste Pick a Brick : 200 sortes par fichier, pièces sans référence écartées', () => {
+  const l = listesPab([[0, 'x', 1, 5], [300121, '3001', 4, 1200], ...Array.from({ length: 200 }, (_, i) => [i + 1, 'p', 0, 2])]);
+  assert.equal(l.length, 2); assert.equal(l[0].split('\r\n').length, 201); assert.equal(l[0].split('\r\n')[1], '300121,999'); assert.equal(l[1], 'elementId,quantity\r\n200,2');
+  assert.ok(casier('75313') >= 0 && casier('75313') < 512);
+});

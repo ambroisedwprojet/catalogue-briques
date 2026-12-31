@@ -5,6 +5,7 @@ Catalogue et comparateur de prix de sets de briques, LEGO et marques alternative
 - `index.html`, `style.css`, `app.js` : le site. `recherche.mjs` : recherche, filtres, difficulté et assistant.
 - `outils/collecter.mjs` : relève les prix sur les pages publiques des boutiques, une requête à la fois. Une boutique qui refuse garde son dernier relevé.
 - `outils/assembler.mjs` : rapproche les offres par code-barres ou numéro de set et écrit `donnees/`.
+- `outils/pieces.mjs` : écrit la liste des pièces de chaque set LEGO dans `donnees/pieces/` (refait à chaque publication, absent de Git). À lancer une fois pour travailler en local.
 - `.github/workflows/site.yml` : relève tout chaque nuit, puis publie sur GitHub Pages.
 
 Essayer : `python -m http.server 4173`, puis http://localhost:4173. Tester : `node --test`.
