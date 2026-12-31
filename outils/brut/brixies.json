@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-31",
+ "sets": [
+  {
+   "url": "https://brixies.de/products/krone-ladewagen-gx520",
+   "marque": "Brixies",
+   "nom": "Krone Ladewagen GX520",
+   "prix": 59.95,
+   "img": "https://brixies.de/cdn/shop/files/Krone_GX_520_PNG_mit_Wasserzeichen.png?v=1796284694&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/deutz-fahr-8280-ttv-technik-rc",
+   "marque": "Brixies",
+   "nom": "Deutz-Fahr 8340 TTV Technik RC",
+   "prix": 249,
+   "img": "https://brixies.de/cdn/shop/files/228.002_Deutz_Fahr_8340_TTV_Technik-RC_Bild_1.png?v=1795098350&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/aebi-terratrac-mit-mahwerk",
+   "marque": "Brixies",
+   "nom": "Aebi Schmidt TerraTrac mit Mähwerk",
+   "prix": 19.95,
+   "img": "https://brixies.de/cdn/shop/files/222.931_Aebi_Schmidt_TerraTrac_mit_Maehwerk.png?v=1794843150&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/pottinger-terria-6040-technik",
+   "marque": "Brixies",
+   "nom": "Pöttinger Terria 6040 Technik",
+   "prix": 99.95,
+   "img": "https://brixies.de/cdn/shop/files/229.002_Poettinger_Terria_6040_Technik-Modell_2.png?v=1792422168&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/pottinger-lion-3030-technik",
+   "marque": "Brixies",
+   "nom": "Pöttinger LION 3030 Technik",
+   "prix": 49.95,
+   "img": "https://brixies.de/cdn/shop/files/229.001_Poettinger_Lion_3030_Technik-Modell_1.png?v=1792420683&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/krampe-flexbody-zdk-18-500-technik",
+   "marque": "Brixies",
+   "nom": "Krampe Flexbody ZDK 18-500 Technik",
+   "prix": 149,
+   "img": "https://brixies.de/cdn/shop/files/Krampe_FlexBody_ZDK_18-500_JB_30-07-2026_1.png?v=1790769284&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/zunhammer-gullefass",
+   "marque": "Brixies",
+   "nom": "Zunhammer Tandem Güllefass",
+   "prix": 44.95,
+   "img": "https://brixies.de/cdn/shop/files/Zunhammer_Guellefass_ArtNr_RG_04082025_1.png?v=1790768902&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-mb-trac-1600-technik-rc",
+   "marque": "Brixies",
+   "nom": "MB-Trac 1600 Technik RC",
+   "prix": 199,
+   "img": "https://brixies.de/cdn/shop/files/Mb-trac_1600_turbo_Technik_web_1.png?v=1787218881&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-zimmerpflanze-bonsai-sakura-dream-klein",
+   "marque": "Brixies",
+   "nom": "BRIXIES Plus Zimmerpflanze Bonsai ",
+   "prix": 9.95,
+   "img": "https://brixies.de/cdn/shop/files/222188_Sakura_Dream_2.png?v=1797083425&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/selektiv-brixies-plus-technik-steyr-cervus-6440-cvt",
+   "marque": "Brixies",
+   "nom": "Steyr Cervus 6440 CVT Technik RC",
+   "prix": 249,
+   "img": "https://brixies.de/cdn/shop/files/222.886_Steyr_Cervus_6440_CVT_Tec_1.png?v=1776681434&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/selektiv-brixies-plus-technik-fendt-1052-vario",
+   "marque": "Brixies",
+   "nom": "Fendt 1052 Vario Technik RC",
+   "prix": 249,
+   "img": "https://brixies.de/cdn/shop/files/222.883_Fendt_1052_Vario_Tec_1.png?v=1776681263&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/selektiv-brixies-plus-technik-claas-axion-9-450",
+   "marque": "Brixies",
+   "nom": "Claas Axion 9.450 Technik RC",
+   "prix": 249,
+   "img": "https://brixies.de/cdn/shop/files/222.881_Claas_Axion_9450_Tec_1_e3b1a9c0-01af-4de7-b7ef-4536bdeece7b.png?v=1777449711&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-fendt-vario-600",
+   "marque": "Brixies",
+   "nom": "Fendt 616 Vario",
+   "prix": 24.95,
+   "img": "https://brixies.de/cdn/shop/files/Fendt_616_Vario_Art.Nr.222.712.png?v=1770799817&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-fendt-1052",
+   "marque": "Brixies",
+   "nom": "Fendt 1052 Vario",
+   "prix": 69.95,
+   "img": "https://brixies.de/cdn/shop/files/222.786_Fendt_1052_Vario_06_32b236ba-da5c-46c1-b705-95af0c5484e1.png?v=1763550911&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-claas-axion-960",
+   "marque": "Brixies",
+   "nom": "CLAAS AXION 960",
+   "prix": 24.95,
+   "img": "https://brixies.de/cdn/shop/files/Claas_Axion_Art.Nr.222.727_5d99e6b6-24b5-4491-862f-2a63fe7b42a2.png?v=1756213498&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-claas-liner-2900-schwader",
+   "marque": "Brixies",
+   "nom": "CLAAS LINER 2900 Schwader",
+   "prix": 24.95,
+   "img": "https://brixies.de/cdn/shop/files/222.730_CLAAS_LINER_2900_Schwader_ca4bb841-971e-4607-932a-ecd4bbd57010.png?v=1756216159&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-claas-jaguar-1200",
+   "marque": "Brixies",
+   "nom": "Claas JAGUAR 1200",
+   "prix": 79.95,
+   "img": "https://brixies.de/cdn/shop/files/222.812_Jaguar_1200_Maishaecksler_4.png?v=1763551241&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus_elbphilharmonie",
+   "marque": "Brixies",
+   "nom": "Luxury Limited Edition 2017 Stück worldwide - Elbphilharmonie",
+   "prix": 299.9,
+   "img": "https://brixies.de/cdn/shop/files/222.717_Elbphilharmonie_1.png?v=1786629763&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-krampe-halfpipe-muldenkipper-in-der-giftbox",
+   "marque": "Brixies",
+   "nom": "Krampe Halfpipe Muldenkipper in der Giftbox",
+   "prix": 34.95,
+   "img": "https://brixies.de/cdn/shop/files/KrampeHalfpipeMuldenkipperHeckklappegeoeffnet_ueberarbeitet13.11_3_ef1794b6-fc20-4ebf-9040-8415b4feb595.png?v=1756217789&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/selektiv-brixies-plus-mb-trac-1600-1-30-scale",
+   "marque": "Brixies",
+   "nom": "MB-Trac 1600 - 1:30 Scale",
+   "prix": 39.95,
+   "img": "https://brixies.de/cdn/shop/files/222.838_MBTrac1600_lime_1_16edc8e2-90e8-4939-96ef-40ab664429f1.png?v=1788966253&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/selektiv-brixies-plus-technik-claas-disco-3200-move-frontmahwerk",
+   "marque": "Brixies",
+   "nom": "Claas Disco 3200 Move Frontmähwerk Technik",
+   "prix": 49.95,
+   "img": "https://brixies.de/cdn/shop/files/229.003_Claas_Disco_Move_web_2.png?v=1786625295&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-kogel-cool-light-shell-mit-zugmaschine",
+   "marque": "Brixies",
+   "nom": "KÖGEL COOL LITESHELL",
+   "prix": 34.95,
+   "img": "https://brixies.de/cdn/shop/files/Kogel_CoolLightshellmitZugmaschine_ArtNr_RG_21072026_3.png?v=1786443608&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-krone-boxliner-eltu70-mit-2-containern",
+   "marque": "Brixies",
+   "nom": "Krone Boxliner eLTU70 mit 2 Containern",
+   "prix": 49.95,
+   "img": "https://brixies.de/cdn/shop/files/222.853_Krone_Boxliner_eLTU70_01.png?v=1774357913&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-krone-cooliner",
+   "marque": "Brixies",
+   "nom": "Krone Cooliner",
+   "prix": 39.95,
+   "img": "https://brixies.de/cdn/shop/files/222.855_Krone_Cool_Liner_01.png?v=1774357973&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-krone-profiliner",
+   "marque": "Brixies",
+   "nom": "Krone Profiliner",
+   "prix": 39.95,
+   "img": "https://brixies.de/cdn/shop/files/222.854_Krone_Profiliner_01.png?v=1774357946&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/selektiv-brixies-plus-technik-kverneland-3300s-variomat",
+   "marque": "Brixies",
+   "nom": "Kverneland 3300S Variomat Technik",
+   "prix": 99,
+   "img": "https://brixies.de/cdn/shop/files/Kverneland_3300S_Technik_5.png?v=1797856241&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-rosenbauer-ct-van",
+   "marque": "Brixies",
+   "nom": "Rosenbauer CT Van",
+   "prix": 29.95,
+   "img": "https://brixies.de/cdn/shop/files/222.875_Rosenbauer_CT_Van_01.png?v=1774433053&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-rosenbauer-einsatzfahzeug-mit-drehleiter",
+   "marque": "Brixies",
+   "nom": "Rosenbauer Einsatzfahzeug mit Drehleiter",
+   "prix": 34.95,
+   "img": "https://brixies.de/cdn/shop/files/222.876_Rosenbauer_Einsatzfahrzeug_Drehleiter_01.png?v=1774367523&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-rosenbauer-elhf",
+   "marque": "Brixies",
+   "nom": "Rosenbauer eLHF",
+   "prix": 39.95,
+   "img": "https://brixies.de/cdn/shop/files/222.877_Rosenbauer_eLHF_01.png?v=1774365635&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-rosenbauer-mt-forest",
+   "marque": "Brixies",
+   "nom": "Rosenbauer MT Forest",
+   "prix": 39.95,
+   "img": "https://brixies.de/cdn/shop/files/222.878_Rosenbauer_MT_Forest_01.png?v=1774363376&width=460"
+  },
+  {
+   "url": "https://brixies.de/products/brixies-plus-rosenbauer-panther",
+   "marque": "Brixies",
+   "nom": "Rosenbauer Panther",
+   "prix": 49.95,
+   "img": "https://brixies.de/cdn/shop/files/222.879_Rosenbauer_Panther_01.png?v=1774361028&width=460"
+  }
+ ]
+}

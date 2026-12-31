@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brickers, brick is love, brick is life</title>
+<meta name="description" content="Comparez les prix des sets LEGO, COBI, CaDA, Mould King, Lumibricks, Pantasy, BlueBrixx et d'autres marques : notes, difficulté, notices, assistant.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230066cc' d='M6 8h7v4h6V8h7v4h3v14H3V12h3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.1.0/index.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<svg hidden>
+  <symbol id="i-loupe" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></symbol>
+  <symbol id="i-coeur" viewBox="0 0 20 20"><path d="M10 17S2.500 12.600 2.500 7.400A3.900 3.900 0 0 1 10 5.800a3.900 3.900 0 0 1 7.500 1.600C17.500 12.600 10 17 10 17z"/></symbol>
+  <symbol id="i-etoile" viewBox="0 0 20 20"><path d="m10 1.800 2.500 5.300 5.800.7-4.300 4 1.150 5.700L10 14.700l-5.150 2.800L6 11.800l-4.300-4 5.800-.7z"/></symbol>
+  <symbol id="i-fermer" viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15"/></symbol>
+  <symbol id="i-sortie" viewBox="0 0 20 20"><path d="M7.500 4.500h-3v11h11v-3M11 4h5v5M16 4l-7 7"/></symbol>
+  <symbol id="i-retour" viewBox="0 0 20 20"><path d="M12 4 6 10l6 6"/></symbol>
+</svg>
+
+<header class="barre">
+  <a class="logo" href="#accueil" aria-label="Brickers, accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8h7v4h6V8h7v4h3v14H3V12h3z"/></svg>Brickers</a>
+  <form class="champ" role="search" id="form-recherche">
+    <svg aria-hidden="true"><use href="#i-loupe"/></svg>
+    <input id="q" type="search" placeholder="Nom, numéro de set, marque" aria-label="Rechercher un set" autocomplete="off" enterkeyhint="search">
+  </form>
+  <nav aria-label="Principale">
+    <a href="#catalogue">Catalogue</a>
+    <a href="#marques">Marques</a>
+    <a href="#vitrine">Ma vitrine</a>
+    <button type="button" id="ouvrir-ia" class="plein">Assistant</button>
+  </nav>
+</header>
+
+<main id="contenu" tabindex="-1"><p class="attente" role="status">Chargement des prix…</p></main>
+
+<div id="plateau" class="plateau" hidden></div>
+
+<aside id="assistant" class="assistant" aria-label="Assistant" hidden>
+  <header><h2>Assistant</h2><button type="button" class="rond" id="fermer-ia" aria-label="Fermer l'assistant"><svg aria-hidden="true"><use href="#i-fermer"/></svg></button></header>
+  <div id="fil" class="fil" role="log" aria-live="polite"></div>
+  <form id="form-ia" class="envoi"><input id="demande" placeholder="Décrivez le set que vous cherchez" aria-label="Votre demande" autocomplete="off"><button class="plein">Envoyer</button></form>
+  <details class="cle">
+    <summary>Brancher Gemini (facultatif)</summary>
+    <p>Sans clé, l'assistant comprend budget, âge, marque, thème, difficulté et nombre de pièces. Avec votre clé, Gemini rédige la réponse : votre question et une courte liste de sets sont alors envoyées à Google.</p>
+    <form id="form-cle"><label for="cle">Clé API Gemini, gardée dans ce navigateur uniquement</label><div class="envoi"><input id="cle" type="password" autocomplete="off"><button>Enregistrer</button></div></form>
+  </details>
+</aside>
+
+<footer>
+  <p><strong>Brickers</strong>, <span lang="en">brick is love, brick is life</span></p>
+  <p id="date-prix"></p>
+  <p>Brickers ne vend rien et ne touche aucune commission. Les prix viennent des pages publiques des boutiques, hors frais de port ; le prix affiché par la boutique fait foi. Historique des sets : <a href="https://rebrickable.com/downloads/">Rebrickable</a>.</p>
+  <p>LEGO® est une marque du Groupe LEGO, qui ne sponsorise, n'autorise ni n'approuve ce site. Les autres marques appartiennent à leurs propriétaires.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

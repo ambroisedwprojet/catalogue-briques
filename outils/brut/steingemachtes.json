@@ -1,0 +1,997 @@
+{
+ "date": "2026-12-31",
+ "sets": [
+  {
+   "url": "https://steingemachtes.de/CaDa-55012-Initial-D-Mazda-FC3S-RX-7-weiss",
+   "marque": "CaDA",
+   "nom": "CaDa 55012 Initial-D Mazda FC3S RX-7 weiß",
+   "prix": 10.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3719/md/cada-55012-initial-d-mazda-fc3s-rx-7-weiss.png"
+  },
+  {
+   "url": "https://steingemachtes.de/CaDa-55013-Initial-D-Mazda-FD3S-RX-7-gelb",
+   "marque": "CaDA",
+   "nom": "CaDa 55013 Initial-D Mazda FD3S RX-7 gelb",
+   "prix": 10.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3720/md/cada-55013-initial-d-mazda-fd3s-rx-7-gelb.png"
+  },
+  {
+   "url": "https://steingemachtes.de/CaDa-C55036W-CaDA-Opel-Astra-V8-Coupe",
+   "marque": "CaDA",
+   "nom": "CaDa C55036W CaDA Opel Astra V8 Coupe",
+   "prix": 19.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5118/md/cada-c55036w-cada-opel-astra-v8-coupe.png"
+  },
+  {
+   "url": "https://steingemachtes.de/CaDa-C55046W-CaDA-YangWang-U8",
+   "marque": "CaDA",
+   "nom": "CaDa C55046W CaDA YangWang U8",
+   "prix": 19.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5119/md/cada-c55046w-cada-yangwang-u8.png"
+  },
+  {
+   "url": "https://steingemachtes.de/CaDA-C62001W-Suzuki-Jimny-112",
+   "marque": "CaDA",
+   "nom": "CaDA C62001W Suzuki Jimny 1:12",
+   "prix": 92.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5121/md/cada-c62001w-suzuki-jimny-112.png"
+  },
+  {
+   "url": "https://steingemachtes.de/CaDa-C65002W-Gabelstapler",
+   "marque": "CaDA",
+   "nom": "CaDa C65002W Gabelstapler",
+   "prix": 19.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5116/md/cada-c65002w-gabelstapler.png"
+  },
+  {
+   "url": "https://steingemachtes.de/CaDa-C65003W-Bagger",
+   "marque": "CaDA",
+   "nom": "CaDa C65003W Bagger",
+   "prix": 19.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5117/md/cada-c65003w-bagger.png"
+  },
+  {
+   "url": "https://steingemachtes.de/CaDA-C651206W-SUV-mit-Fernsteuerung",
+   "marque": "CaDA",
+   "nom": "CaDA C651206W SUV mit Fernsteuerung",
+   "prix": 52.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5122/md/cada-c651206w-suv-mit-fernsteuerung.png"
+  },
+  {
+   "url": "https://steingemachtes.de/CaDA-C71009W-Solar-System",
+   "marque": "CaDA",
+   "nom": "CaDA C71009W Solar System",
+   "prix": 42.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5120/md/cada-c71009w-solar-system.png"
+  },
+  {
+   "url": "https://steingemachtes.de/COBI-20009-Weihnachtsdeko-Christbaumschuck-Mistelkranz-Zuckerstange",
+   "marque": "Cobi",
+   "nom": "COBI 20009 Weihnachtsdeko - Christbaumschuck Mistelkranz...",
+   "prix": 8.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4951/md/cobi-20009-weihnachtsdeko-christbaumschuck-mistelkranz-zuckerstange~7.png"
+  },
+  {
+   "url": "https://steingemachtes.de/COBI-20011-Weihnachtsdeko-Christbaumschuck-Weihnachtsmann",
+   "marque": "Cobi",
+   "nom": "COBI 20011 Weihnachtsdeko - Christbaumschuck Weihnachtsmann",
+   "prix": 8.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4952/md/cobi-20011-weihnachtsdeko-christbaumschuck-weihnachtsmann~4.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-20016-Osterkueken",
+   "marque": "Cobi",
+   "nom": "Cobi 20016 Osterküken",
+   "prix": 8.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4983/md/cobi-20016-osterkueken~4.png"
+  },
+  {
+   "url": "https://steingemachtes.de/COBI-20070-Gladiatoren-Schule",
+   "marque": "Cobi",
+   "nom": "COBI 20070 Gladiatoren Schule",
+   "prix": 44.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4959/md/cobi-20070-gladiatoren-schule~8.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-20072-Praetorian-Guard-3-Praetorianerfiguren",
+   "marque": "Cobi",
+   "nom": "Cobi 20072 Praetorian Guard - 3 Prätorianerfiguren",
+   "prix": 14.39,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5084/md/cobi-20072-praetorian-guard-3-praetorianerfiguren.png"
+  },
+  {
+   "url": "https://steingemachtes.de/COBI-20073-Roemische-Auxilia-3-Soldaten-Figuren",
+   "marque": "Cobi",
+   "nom": "COBI 20073 Römische Auxilia - 3 Soldaten Figuren",
+   "prix": 14.39,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5085/md/cobi-20073-roemische-auxilia-3-soldaten-figuren.png"
+  },
+  {
+   "url": "https://steingemachtes.de/COBI-20075-Germanische-Krieger",
+   "marque": "Cobi",
+   "nom": "COBI 20075 Germanische Krieger",
+   "prix": 14.39,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5087/md/cobi-20075-germanische-krieger.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2269-Cromwell-Mk-IV-Hella",
+   "marque": "Cobi",
+   "nom": "Cobi 2269 Cromwell Mk. IV Hella",
+   "prix": 44.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4961/md/cobi-2269-cromwell-mk-iv-hella~7.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2279-HMC-M8-Scott",
+   "marque": "Cobi",
+   "nom": "Cobi 2279 H.M.C M8 Scott",
+   "prix": 44.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4891/md/cobi-2279-hmc-m8-scott~6.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2283-SDKFZ251-9-Stummel",
+   "marque": "Cobi",
+   "nom": "Cobi 2283 SD.KFZ.251/9 Stummel",
+   "prix": 44.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4503/md/cobi-2283-sdkfz251-9-stummel.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2287-Sd-Kfz-234-2-Puma",
+   "marque": "Cobi",
+   "nom": "Cobi 2287 Sd. Kfz. 234/2 Puma",
+   "prix": 42.29,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4787/md/cobi-2287-sd-kfz-234-2-puma.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2288-SdKfz-234-3-Stummel",
+   "marque": "Cobi",
+   "nom": "Cobi 2288 Sd.Kfz. 234/3 Stummel",
+   "prix": 42.29,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4985/md/cobi-2288-sdkfz-234-3-stummel~7.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2289-Panzer-III-AusfJ",
+   "marque": "Cobi",
+   "nom": "Cobi 2289 Panzer III Ausf.J",
+   "prix": 44.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4986/md/cobi-2289-panzer-iii-ausfj~7.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-24600-Barkas-B1000-hellblau",
+   "marque": "Cobi",
+   "nom": "Cobi 24600 Barkas B1000 hellblau",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4989/md/cobi-24600-barkas-b1000-hellblau~6.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-24608-RAM-1500-Police",
+   "marque": "Cobi",
+   "nom": "Cobi 24608 RAM 1500 Police",
+   "prix": 23.39,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5054/md/cobi-24608-ram-1500-police~5.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-24621-Volkswagen-T2b-Bus-orange",
+   "marque": "Cobi",
+   "nom": "Cobi 24621 Volkswagen T2b Bus orange",
+   "prix": 23.39,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5062/md/cobi-24621-volkswagen-t2b-bus-orange~33.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-24622-Volkswagen-T2b-Feuerwehr-Bus",
+   "marque": "Cobi",
+   "nom": "Cobi 24622 Volkswagen T2b Feuerwehr Bus",
+   "prix": 23.39,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5071/md/cobi-24622-volkswagen-t2b-feuerwehr-bus.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2597-Panzerkampfwagen-II-Ausf-F",
+   "marque": "Cobi",
+   "nom": "Cobi 2597 Panzerkampfwagen II Ausf. F",
+   "prix": 71.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5073/md/cobi-2597-panzerkampfwagen-ii-ausf-f.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2658-Tankette-TK-3",
+   "marque": "Cobi",
+   "nom": "Cobi 2658 Tankette TK-3",
+   "prix": 31.49,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5074/md/cobi-2658-tankette-tk-3.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-2735-PzKpfw-VI-Tiger-AusfE",
+   "marque": "Cobi",
+   "nom": "Cobi 2735 Pz.Kpfw. VI Tiger Ausf.E",
+   "prix": 33.29,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5076/md/cobi-2735-pzkpfw-vi-tiger-ausfe.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-3110-DUKW-Amphibienfahrzeug-D-Day",
+   "marque": "Cobi",
+   "nom": "Cobi 3110 DUKW Amphibienfahrzeug D-Day",
+   "prix": 44.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4965/md/cobi-3110-dukw-amphibienfahrzeug-d-day~11.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-3113-Panzer-VI-Ausf-B-Koenigstiger",
+   "marque": "Cobi",
+   "nom": "Cobi 3113 Panzer VI Ausf. B Königstiger",
+   "prix": 62.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5127/md/cobi-3113-panzer-vi-ausf-b-koenigstiger.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-3121V2-Rakete-Vergeltungswaffe",
+   "marque": "Cobi",
+   "nom": "Cobi 3121V2 Rakete Vergeltungswaffe",
+   "prix": 44.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4963/md/cobi-3121v2-rakete-vergeltungswaffe~6.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-3135-V-1-Flying-Bomb-FI-103",
+   "marque": "Cobi",
+   "nom": "Cobi 3135 V-1 Flying Bomb (FI 103)",
+   "prix": 26.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5078/md/cobi-3135-v-1-flying-bomb-fi-103.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-4849-LCVP-Higgins-Boat",
+   "marque": "Cobi",
+   "nom": "Cobi 4849 LCVP Higgins Boat",
+   "prix": 53.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5083/md/cobi-4849-lcvp-higgins-boat.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-5724-Morane-Saulnier-MS406",
+   "marque": "Cobi",
+   "nom": "Cobi 5724 Morane-Saulnier MS.406",
+   "prix": 26.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3977/md/cobi-5724-morane-saulnier-ms406.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Cobi-5862-Yakovlev-Yak-3",
+   "marque": "Cobi",
+   "nom": "Cobi 5862 Yakovlev Yak-3",
+   "prix": 22.49,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5126/md/cobi-5862-yakovlev-yak-3.png"
+  },
+  {
+   "url": "https://steingemachtes.de/DK-5013-Deer-Head-Hirschkopf",
+   "marque": "DK",
+   "nom": "DK-5013 Deer Head - Hirschkopf",
+   "prix": 44.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5125/md/dk-5013-deer-head-hirschkopf.png"
+  },
+  {
+   "url": "https://steingemachtes.de/DK-5015-Eagle-Head-Adlerkopf",
+   "marque": "DK",
+   "nom": "DK-5015 Eagle Head - Adlerkopf",
+   "prix": 44.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5124/md/dk-5015-eagle-head-adlerkopf.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Dubie-441-Baustein-Set-Zoo-Tiere-grosse-Klemmbausteine",
+   "marque": "Dubie",
+   "nom": "Dubie 441 Baustein-Set Zoo Tiere große Klemmbausteine",
+   "prix": 10,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/3997/md/dubie-441-baustein-set-zoo-tiere-grosse-klemmbausteine.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Dubie-Baseplate-Big-Brick-12x12-grosse-Noppen-Hellgrau",
+   "marque": "Dubie",
+   "nom": "Dubie Baseplate Big Brick 12x12 große Noppen Hellgrau",
+   "prix": 1.8,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4779/md/dubie-baseplate-big-brick-12x12-grosse-noppen-hellgrau.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Dubie-Baseplate-Big-Brick-12x12-grosse-Noppen-Tan",
+   "marque": "Dubie",
+   "nom": "Dubie Baseplate Big Brick 12x12 große Noppen Tan",
+   "prix": 1.8,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4780/md/dubie-baseplate-big-brick-12x12-grosse-noppen-tan~2.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Dubie-Baseplate-Big-Brick-12x12-grosse-Noppen-Weiss",
+   "marque": "Dubie",
+   "nom": "Dubie Baseplate Big Brick 12x12 große Noppen...",
+   "prix": 1.8,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4781/md/dubie-baseplate-big-brick-12x12-grosse-noppen-weiss.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Feelo-1801-Puppenhaus-Landhaus-grosse-Klemmbausteine",
+   "marque": "Feelo",
+   "nom": "Feelo 1801 Puppenhaus: Landhaus - große...",
+   "prix": 48.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4870/md/feelo-1801-puppenhaus-landhaus-grosse-klemmbausteine~7.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Feelo-1802-Puppenhaus-Villa-grosse-Klemmbausteine",
+   "marque": "Feelo",
+   "nom": "Feelo 1802 Puppenhaus: Villa - große Klemmbausteine",
+   "prix": 55.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4871/md/feelo-1802-puppenhaus-villa-grosse-klemmbausteine~7.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Feelo-1806-Puppenhaus-Stadtvilla-grosse-Klemmbausteine",
+   "marque": "Feelo",
+   "nom": "Feelo 1806 Puppenhaus: Stadtvilla - große...",
+   "prix": 31.49,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4869/md/feelo-1806-puppenhaus-stadtvilla-grosse-klemmbausteine~4.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Feelo-1810-Puppenhaus-grosse-Klemmbausteine",
+   "marque": "Feelo",
+   "nom": "Feelo 1810 Puppenhaus - große Klemmbausteine",
+   "prix": 31.49,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4868/md/feelo-1810-puppenhaus-grosse-klemmbausteine~5.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Feelo-1812-Puppenhaus-modernes-Stadthaus-mit-Garage",
+   "marque": "Feelo",
+   "nom": "Feelo 1812 Puppenhaus: modernes Stadthaus mit Garage",
+   "prix": 62.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4924/md/feelo-1812-puppenhaus-modernes-stadthaus-mit-garage.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Gudi-8725-Transform-Mecha-Dino-Ankylosaurus",
+   "marque": "Gudi",
+   "nom": "Gudi 8725 Transform Mecha-Dino Ankylosaurus",
+   "prix": 11.69,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4500/md/gudi-8725-transform-mecha-dino-ankylosaurus.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Gudi-8727-Transform-Mecha-Dino-Parasaurus",
+   "marque": "Gudi",
+   "nom": "Gudi 8727 Transform Mecha-Dino Parasaurus",
+   "prix": 11.69,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4502/md/gudi-8727-transform-mecha-dino-parasaurus.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Inbrixx-881005-Teddy-Pirat",
+   "marque": "Inbrixx",
+   "nom": "Inbrixx 881005 Teddy - Pirat",
+   "prix": 14.39,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4680/md/inbrixx-881005-teddy-pirat.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Inbrixx-881006-Teddy-mit-chinesischem-Drachen",
+   "marque": "Inbrixx",
+   "nom": "Inbrixx 881006 Teddy mit chinesischem Drachen",
+   "prix": 14.39,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4681/md/inbrixx-881006-teddy-mit-chinesischem-drachen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Inbrixx-881202-Teddy-Eisdiele",
+   "marque": "Inbrixx",
+   "nom": "Inbrixx 881202 Teddy Eisdiele",
+   "prix": 14.39,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4840/md/inbrixx-881202-teddy-eisdiele.png"
+  },
+  {
+   "url": "https://steingemachtes.de/LOZ-1029-The-Burj-Al-Arab-Hotel",
+   "marque": "LOZ",
+   "nom": "LOZ 1029 The Burj Al Arab Hotel",
+   "prix": 41.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4634/md/loz-1029-the-burj-al-arab-hotel.png"
+  },
+  {
+   "url": "https://steingemachtes.de/LOZ-1225-Maerchenhaus-Rotkaeppchen",
+   "marque": "LOZ",
+   "nom": "LOZ 1225 Märchenhaus Rotkäppchen",
+   "prix": 11.19,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4663/md/loz-1225-maerchenhaus-rotkaeppchen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/LOZ-1932-Schmuckkaestchen-mit-Sonnenblumen-Schmetterling",
+   "marque": "LOZ",
+   "nom": "LOZ 1932 Schmuckkästchen mit Sonnenblumen &...",
+   "prix": 17.49,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4642/md/loz-1932-schmuckkaestchen-mit-sonnenblumen-schmetterling.png"
+  },
+  {
+   "url": "https://steingemachtes.de/LOZ-1933-Schmuckkaestchen-mit-Sonnenblumen",
+   "marque": "LOZ",
+   "nom": "LOZ 1933 Schmuckkästchen mit Sonnenblumen",
+   "prix": 17.49,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4641/md/loz-1933-schmuckkaestchen-mit-sonnenblumen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/LOZ-1942-Butchers-Shop-Metzgerei",
+   "marque": "LOZ",
+   "nom": "LOZ 1942 Butchers Shop - Metzgerei",
+   "prix": 17.49,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4639/md/loz-1942-butchers-shop-metzgerei.png"
+  },
+  {
+   "url": "https://steingemachtes.de/LOZ-Corner-1902-Schlafzimmer",
+   "marque": "LOZ",
+   "nom": "LOZ Corner 1902 Schlafzimmer",
+   "prix": 10.49,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4644/md/loz-corner-1902-schlafzimmer.png"
+  },
+  {
+   "url": "https://steingemachtes.de/LOZ-Ideas-1747-Multiverse-1-4-Portalreise-in-die-Steinzeit",
+   "marque": "LOZ",
+   "nom": "LOZ Ideas 1747 Multiverse 1/4 Portalreise in die Steinzeit",
+   "prix": 9.79,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4691/md/loz-ideas-1747-multiverse-1-4-portalreise-in-die-steinzeit.png"
+  },
+  {
+   "url": "https://steingemachtes.de/LOZ-Ideas-1748-Multiverse-2-4-Portalreise-Labor",
+   "marque": "LOZ",
+   "nom": "LOZ Ideas 1748 Multiverse 2/4 Portalreise Labor",
+   "prix": 9.79,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4692/md/loz-ideas-1748-multiverse-2-4-portalreise-labor.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-10029S-Cabrio-Muscle-Car",
+   "marque": "Mould-King",
+   "nom": "Mould King 10029S Cabrio Muscle Car",
+   "prix": 54.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5151/md/mould-king-10029s-cabrio-muscle-car.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-10076-3-in-1-Creative-Idea-Set-Roter-Sportwagen-LKW-Duesenjet",
+   "marque": "Mould-King",
+   "nom": "Mould King 10076 - 3 in 1 Creative Idea Set (Roter...",
+   "prix": 34.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5153/md/mould-king-10076-3-in-1-creative-idea-set-roter-sportwagen-lkw-duesenjet.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-10082-Feuerwehrboot",
+   "marque": "Mould-King",
+   "nom": "Mould King 10082 Feuerwehrboot",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5112/md/mould-king-10082-feuerwehrboot.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-10084-Polizei-Boot",
+   "marque": "Mould-King",
+   "nom": "Mould King 10084 Polizei Boot",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5111/md/mould-king-10084-polizei-boot.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-10135-Fischkutter",
+   "marque": "Mould-King",
+   "nom": "Mould King 10135 Fischkutter",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5152/md/mould-king-10135-fischkutter.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-10202-Lambo-V12-Motor-und-Getriebe",
+   "marque": "Mould-King",
+   "nom": "Mould King 10202 Lambo V12 - Motor und Getriebe",
+   "prix": 64.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5128/md/mould-king-10202-lambo-v12-motor-und-getriebe.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-13192-Imperiales-Segelschiff",
+   "marque": "Mould-King",
+   "nom": "Mould King 13192 Imperiales Segelschiff",
+   "prix": 152.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5154/md/mould-king-13192-imperiales-segelschiff.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24018-Technik-Off-Road-SUV",
+   "marque": "Mould-King",
+   "nom": "Mould King 24018 Technik Off-Road SUV",
+   "prix": 12.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5104/md/mould-king-24018-technik-off-road-suv.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24021-Technik-Muldenkipper",
+   "marque": "Mould-King",
+   "nom": "Mould King 24021 Technik Muldenkipper",
+   "prix": 12.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5108/md/mould-king-24021-technik-muldenkipper.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24024-Technik-Farm-Traktor",
+   "marque": "Mould-King",
+   "nom": "Mould King 24024 Technik Farm Traktor",
+   "prix": 12.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5107/md/mould-king-24024-technik-farm-traktor.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24028-Grill-Stand-BBQ",
+   "marque": "Mould-King",
+   "nom": "Mould King 24028 Grill Stand BBQ",
+   "prix": 9.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5140/md/mould-king-24028-grill-stand-bbq.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24030-Spiesse-Stand",
+   "marque": "Mould-King",
+   "nom": "Mould King 24030 Spieße Stand",
+   "prix": 9.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5133/md/mould-king-24030-spiesse-stand.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24032-Blumenstand",
+   "marque": "Mould-King",
+   "nom": "Mould King 24032 Blumenstand",
+   "prix": 9.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5136/md/mould-king-24032-blumenstand.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24033-Eiscreme-Wagen-und-Greifautomaten",
+   "marque": "Mould-King",
+   "nom": "Mould King 24033 Eiscreme-Wagen und Greifautomaten",
+   "prix": 9.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5134/md/mould-king-24033-eiscreme-wagen-und-greifautomaten.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24064-Mobile-Ramen-Cart",
+   "marque": "Mould-King",
+   "nom": "Mould King 24064 Mobile Ramen Cart",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5115/md/mould-king-24064-mobile-ramen-cart.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24070-Container-LKW",
+   "marque": "Mould-King",
+   "nom": "Mould King 24070 – Container LKW",
+   "prix": 29.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5155/md/mould-king-24070-container-lkw.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24083-Radlader",
+   "marque": "Mould-King",
+   "nom": "Mould King 24083 – Radlader",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5156/md/mould-king-24083-radlader.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24088-Muellwagen",
+   "marque": "Mould-King",
+   "nom": "Mould King 24088 Müllwagen",
+   "prix": 27.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5157/md/mould-king-24088-muellwagen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24089-Bagger",
+   "marque": "Mould-King",
+   "nom": "Mould King 24089 Bagger",
+   "prix": 29.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5158/md/mould-king-24089-bagger.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24092-Kranwagen",
+   "marque": "Mould-King",
+   "nom": "Mould King 24092 Kranwagen",
+   "prix": 34.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5114/md/mould-king-24092-kranwagen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24107-Gaensebluemchen-Blumentopf",
+   "marque": "Mould-King",
+   "nom": "Mould King 24107 Gänseblümchen-Blumentopf",
+   "prix": 42.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5159/md/mould-king-24107-gaensebluemchen-blumentopf.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24108-Orchidee-im-Topf",
+   "marque": "Mould-King",
+   "nom": "Mould King 24108 Orchidee im Topf",
+   "prix": 42.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5168/md/mould-king-24108-orchidee-im-topf.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24110-Sonnenblumen-im-Topf",
+   "marque": "Mould-King",
+   "nom": "Mould King 24110 Sonnenblumen im Topf",
+   "prix": 34.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5169/md/mould-king-24110-sonnenblumen-im-topf.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24113-Drei-Kleine-Pflanzen",
+   "marque": "Mould-King",
+   "nom": "Mould King 24113 Drei Kleine Pflanzen",
+   "prix": 9.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5170/md/mould-king-24113-drei-kleine-pflanzen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24115-3-Kleine-Pflanzen",
+   "marque": "Mould-King",
+   "nom": "Mould King 24115 3 Kleine Pflanzen",
+   "prix": 9.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5137/md/mould-king-24115-3-kleine-pflanzen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24116-3-Kleine-Pflanzen",
+   "marque": "Mould-King",
+   "nom": "Mould King 24116 3 Kleine Pflanzen",
+   "prix": 9.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5138/md/mould-king-24116-3-kleine-pflanzen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-24117-3-Kleine-Pflanzen",
+   "marque": "Mould-King",
+   "nom": "Mould King 24117 3 Kleine Pflanzen",
+   "prix": 9.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5139/md/mould-king-24117-3-kleine-pflanzen.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27001-Blauer-Sportwagen-inkl-Vitrine",
+   "marque": "Mould-King",
+   "nom": "Mould King 27001 Blauer Sportwagen inkl. Vitrine",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5110/md/mould-king-27001-blauer-sportwagen-inkl-vitrine~2.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27002-USA-Polizeiauto-inkl-Vitrine",
+   "marque": "Mould-King",
+   "nom": "Mould King 27002 USA Polizeiauto inkl. Vitrine",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4699/md/mould-king-27002-usa-polizeiauto-inkl-vitrine.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27041S-F8-Sportwagen-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27041S – F8 Sportwagen inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5171/md/mould-king-27041s-f8-sportwagen-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27048S-1967-Musclecar-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27048S - 1967 Musclecar inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5174/md/mould-king-27048s-1967-musclecar-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27049S-Carger-RT-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27049S Carger RT inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5175/md/mould-king-27049s-carger-rt-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27050S-Silver-Martin-007-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27050S Silver Martin 007 inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5176/md/mould-king-27050s-silver-martin-007-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27068-Sportwagen-Pista-inkl-Vitrine",
+   "marque": "Mould-King",
+   "nom": "Mould King 27068 Sportwagen Pista inkl. Vitrine",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5113/md/mould-king-27068-sportwagen-pista-inkl-vitrine.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27084-Martin-V8-1977-inkl-Vitrine",
+   "marque": "Mould-King",
+   "nom": "Mould King 27084 Martin V8 1977 inkl. Vitrine",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5109/md/mould-king-27084-martin-v8-1977-inkl-vitrine.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27089-Langheck-Rennwagen-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27089 Langheck-Rennwagen inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5177/md/mould-king-27089-langheck-rennwagen-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27090-Shelby-GT500-Police-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27090 Shelby GT500 Police inkl. Showcase",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5178/md/mould-king-27090-shelby-gt500-police-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27092-Supersportwagen-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27092 Supersportwagen inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5179/md/mould-king-27092-supersportwagen-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27104-Phantom-III-Oldtimer-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27104 Phantom III Oldtimer inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5180/md/mould-king-27104-phantom-iii-oldtimer-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27105-4L-Luxus-Oldtimer-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27105 4L Luxus Oldtimer inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5181/md/mould-king-27105-4l-luxus-oldtimer-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27109-Venom-F5-Sportscar-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27109 Venom F5 Sportscar inkl. Showcase",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5182/md/mould-king-27109-venom-f5-sportscar-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27111-Shelby-Cobra-427-Roadster-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27111 Shelby Cobra 427 Roadster inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5183/md/mould-king-27111-shelby-cobra-427-roadster-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27112-Jesko-Absolut-Hypercar-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27112 Jesko Absolut Hypercar inkl. Showcase",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5184/md/mould-king-27112-jesko-absolut-hypercar-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27113-MartinDB12-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27113 – MartinDB12 inkl. Showcase",
+   "prix": 18.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5173/md/mould-king-27113-martindb12-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Mould-King-27114-Martin-One-77-inkl-Showcase",
+   "marque": "Mould-King",
+   "nom": "Mould King 27114 – Martin One 77 inkl. Showcase",
+   "prix": 17.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5172/md/mould-king-27114-martin-one-77-inkl-showcase.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Panlos-612005-Brontosaurus-inkl-Skelett",
+   "marque": "Panlos",
+   "nom": "Panlos 612005 Brontosaurus inkl. Skelett",
+   "prix": 34.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4015/md/panlos-612005-brontosaurus-inkl-skelett.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Panlos-612006-Pterosaurus-inkl-Skelett",
+   "marque": "Panlos",
+   "nom": "Panlos 612006 Pterosaurus inkl. Skelett",
+   "prix": 34.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4014/md/panlos-612006-pterosaurus-inkl-skelett.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Panlos-656010-Spieluhr-Baer-mit-Luftballons",
+   "marque": "Panlos",
+   "nom": "Panlos 656010 Spieluhr Bär mit Luftballons",
+   "prix": 24.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/4384/md/panlos-656010-spieluhr-baer-mit-luftballons.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Pantasy-85009-Retro-Grammophon",
+   "marque": "Pantasy",
+   "nom": "Pantasy 85009 Retro Grammophon",
+   "prix": 49.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5160/md/pantasy-85009-retro-grammophon.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Pantasy-85016-Retro-Kaugummiautomat",
+   "marque": "Pantasy",
+   "nom": "Pantasy 85016 Retro Kaugummiautomat",
+   "prix": 73.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5161/md/pantasy-85016-retro-kaugummiautomat.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Pantasy-85048-Retro-Radio",
+   "marque": "Pantasy",
+   "nom": "Pantasy 85048 Retro Radio",
+   "prix": 59.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5162/md/pantasy-85048-retro-radio.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Revell-00960-U96-U-Boot-Das-Boot",
+   "marque": "Revell",
+   "nom": "",
+   "prix": 215.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4852/md/revell-00960-u96-u-boot-das-boot~3.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Revell-00961-Bell-Boing-V-22-Osprey",
+   "marque": "Revell",
+   "nom": "Revell 00961 Bell Boing V-22 Osprey",
+   "prix": 235.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5164/md/revell-00961-bell-boing-v-22-osprey.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Revell-00962-Iron-Maiden-Spitfire-MKII-Aces-High",
+   "marque": "Revell",
+   "nom": "Revell 00962 Iron Maiden Spitfire MK.II Aces High",
+   "prix": 159.99,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/5165/md/revell-00962-iron-maiden-spitfire-mkii-aces-high.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Revell-00963-Mavericks-F-14A-Tomcat-Top-Gun",
+   "marque": "Revell",
+   "nom": "",
+   "prix": 204.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/5166/md/revell-00963-mavericks-f-14a-tomcat-top-gun.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-3312-Architecture-Set-Hui-Style-Korridor",
+   "marque": "Wange",
+   "nom": "Wange 3312 Architecture-Set Hui Style Korridor",
+   "prix": 6.12,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/3548/md/wange-3312-architecture-set-hui-style-korridor.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-3313-Architecture-Set-Hui-Style-Eingangstor",
+   "marque": "Wange",
+   "nom": "Wange 3313 Architecture-Set Hui Style Eingangstor",
+   "prix": 5.76,
+   "stock": false,
+   "img": "https://steingemachtes.de/media/image/product/3549/md/wange-3313-architecture-set-hui-style-eingangstor.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-4217-Architect-Set-Marina-Bay-Sands-Hotel-Singapur",
+   "marque": "Wange",
+   "nom": "Wange 4217 Architect-Set Marina Bay Sands Hotel Singapur",
+   "prix": 10.8,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3359/md/wange-4217-architect-set-marina-bay-sands-hotel-singapur.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-4218-Architect-Set-Merlion-Statue-Singapur-Meerjungfrau-Loewe",
+   "marque": "Wange",
+   "nom": "Wange 4218 Architect-Set Merlion Statue Singapur...",
+   "prix": 10.8,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3608/md/wange-4218-architect-set-merlion-statue-singapur-meerjungfrau-loewe.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-4310-Mansarde-Architect-Set-Hui-Style-Haus-China",
+   "marque": "Wange",
+   "nom": "Wange 4310 Mansarde Architect-Set Hui-Style Haus China",
+   "prix": 24.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3362/md/wange-4310-mansarde-architect-set-hui-style-haus-china.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-5222-Architect-Set-Tempel-of-Heaven-of-Beijing-Himmelstempel-Peking",
+   "marque": "Wange",
+   "nom": "Wange 5222 Architect-Set Tempel of Heaven of Beijing /...",
+   "prix": 18,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3516/md/wange-5222-architect-set-tempel-of-heaven-of-beijing-himmelstempel-peking.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-6221-Halle-der-hoechsten-Harmonie",
+   "marque": "Wange",
+   "nom": "Wange 6221 Halle der höchsten Harmonie",
+   "prix": 79.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3955/md/wange-6221-halle-der-hoechsten-harmonie.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-8808-Baseplate-50x50-Noppen-ca-40x40cm-Blau-blue",
+   "marque": "Wange",
+   "nom": "Wange 8808 Baseplate 50x50 Noppen ca. 40x40cm Blau blue",
+   "prix": 4.99,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/4180/md/wange-8808-baseplate-50x50-noppen-ca-40x40cm-blau-blue.png"
+  },
+  {
+   "url": "https://steingemachtes.de/Wange-8818-Baseplate-Baseballfeld-32x32",
+   "marque": "Wange",
+   "nom": "Wange 8818 Baseplate Baseballfeld 32x32",
+   "prix": 1.44,
+   "stock": true,
+   "img": "https://steingemachtes.de/media/image/product/3747/md/wange-8818-baseplate-baseballfeld-32x32.png"
+  }
+ ]
+}
