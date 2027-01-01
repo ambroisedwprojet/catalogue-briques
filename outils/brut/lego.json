@@ -492,20 +492,6 @@
    "nouveau": false
   },
   {
-   "num": "40866",
-   "nom": "L’aventure en traîneau du Père Noël",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/santas-holiday-sleigh-adventure-40866",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt70eb54487acc72aa/bltef325e4d60641b11-40866_Prod_en-gb.png",
-   "prix": 29.99,
-   "normal": 29.99,
-   "pieces": 187,
-   "age": "9+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "10366",
    "nom": "L’aquarium tropical",
    "theme": "LEGO® Icons",
@@ -516,6 +502,20 @@
    "pieces": 4154,
    "age": "18+",
    "note": 4.9,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "40866",
+   "nom": "L’aventure en traîneau du Père Noël",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/santas-holiday-sleigh-adventure-40866",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt70eb54487acc72aa/bltef325e4d60641b11-40866_Prod_en-gb.png",
+   "prix": 29.99,
+   "normal": 29.99,
+   "pieces": 187,
+   "age": "9+",
+   "note": 5,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -590,6 +590,20 @@
    "nouveau": false
   },
   {
+   "num": "76355",
+   "nom": "La Batmobile™ de Batman, le défi",
+   "theme": "Batman™",
+   "url": "https://www.lego.com/fr-fr/product/batman-returns-batmobile-76355",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltfbc74614e1423428/76355_Prod.png",
+   "prix": 209.99,
+   "normal": 209.99,
+   "pieces": 2269,
+   "age": "18+",
+   "note": 4,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "40975",
    "nom": "Château de Poudlard miniature",
    "theme": "Harry Potter™",
@@ -600,20 +614,6 @@
    "pieces": 700,
    "age": "10+",
    "note": 4.5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "76355",
-   "nom": "La Batmobile™ de Batman, le défi",
-   "theme": "DC",
-   "url": "https://www.lego.com/fr-fr/product/batman-returns-batmobile-76355",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltfbc74614e1423428/76355_Prod.png",
-   "prix": 209.99,
-   "normal": 209.99,
-   "pieces": 2269,
-   "age": "18+",
-   "note": 4,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -772,20 +772,6 @@
    "nouveau": false
   },
   {
-   "num": "43300",
-   "nom": "Winnie l'Ourson",
-   "theme": "Disney™",
-   "url": "https://www.lego.com/fr-fr/product/winnie-the-pooh-43300",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt90ec9b36934c6763/blt1bf4465602ddf9aa-43300_Prod_en-gb.png",
-   "prix": 149.99,
-   "normal": 149.99,
-   "pieces": 1399,
-   "age": "18+",
-   "note": 4.8,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "21358",
    "nom": "Le distributeur de minifigurines",
    "theme": "Ideas",
@@ -795,20 +781,6 @@
    "normal": 169.99,
    "pieces": 1343,
    "age": "18+",
-   "note": 4.7,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "40806",
-   "nom": "AT-AT™ Walker façon pain d’épices",
-   "theme": "Star Wars™",
-   "url": "https://www.lego.com/fr-fr/product/gingerbread-at-at-walker-40806",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt6d4c85ec676b3157/40806_Prod.png",
-   "prix": 59.99,
-   "normal": 59.99,
-   "pieces": 697,
-   "age": "10+",
    "note": 4.7,
    "dispo": "E_AVAILABLE",
    "nouveau": false
@@ -836,6 +808,20 @@
    "prix": 299.99,
    "normal": 299.99,
    "pieces": 2912,
+   "age": "18+",
+   "note": 4.8,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "43300",
+   "nom": "Winnie l'Ourson",
+   "theme": "Disney™",
+   "url": "https://www.lego.com/fr-fr/product/winnie-the-pooh-43300",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt90ec9b36934c6763/blt1bf4465602ddf9aa-43300_Prod_en-gb.png",
+   "prix": 149.99,
+   "normal": 149.99,
+   "pieces": 1399,
    "age": "18+",
    "note": 4.8,
    "dispo": "E_AVAILABLE",
@@ -870,6 +856,20 @@
    "nouveau": false
   },
   {
+   "num": "40806",
+   "nom": "AT-AT™ Walker façon pain d’épices",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/gingerbread-at-at-walker-40806",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt6d4c85ec676b3157/40806_Prod.png",
+   "prix": 59.99,
+   "normal": 59.99,
+   "pieces": 697,
+   "age": "10+",
+   "note": 4.7,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "10313",
    "nom": "Bouquet de fleurs sauvages",
    "theme": "Botanicals",
@@ -900,7 +900,7 @@
   {
    "num": "21357",
    "nom": "Disney Pixar Luxo Jr.",
-   "theme": "Ideas",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/disney-pixar-luxo-jr-21357",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt9ed8450ea64591dc/21357_Prod_en-gb.png",
    "prix": 69.99,
@@ -968,20 +968,6 @@
    "nouveau": false
   },
   {
-   "num": "21376",
-   "nom": "Le chat roux",
-   "theme": "Ideas",
-   "url": "https://www.lego.com/fr-fr/product/orange-cat-21376",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt3f94791a689b7ac6/blted58edc393988117-21376_Prod.png",
-   "prix": 99.99,
-   "normal": 99.99,
-   "pieces": 1755,
-   "age": "18+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "43324",
    "nom": "La Belle et le Clochard",
    "theme": "Disney™",
@@ -1024,6 +1010,20 @@
    "nouveau": false
   },
   {
+   "num": "21376",
+   "nom": "Le chat roux",
+   "theme": "Ideas",
+   "url": "https://www.lego.com/fr-fr/product/orange-cat-21376",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt3f94791a689b7ac6/blted58edc393988117-21376_Prod.png",
+   "prix": 99.99,
+   "normal": 99.99,
+   "pieces": 1755,
+   "age": "18+",
+   "note": 5,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "42172",
    "nom": "McLaren P1™",
    "theme": "Technic",
@@ -1034,20 +1034,6 @@
    "pieces": 3893,
    "age": "18+",
    "note": 4.6,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "11512",
-   "nom": "Pothos doré tombant",
-   "theme": "Botanicals",
-   "url": "https://www.lego.com/fr-fr/product/hanging-golden-pothos-11512",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt621a9fb4f7d5deba/bltc8cac287dd2bee85-11512_Prod_en-gb.png",
-   "prix": 59.99,
-   "normal": 59.99,
-   "pieces": 372,
-   "age": "18+",
-   "note": 4.5,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -1122,20 +1108,6 @@
    "nouveau": false
   },
   {
-   "num": "11380",
-   "nom": "Le vélo de route",
-   "theme": "LEGO® Icons",
-   "url": "https://www.lego.com/fr-fr/product/road-bike-11380",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt9856b50107421ce5/blte9afc6fc58e0fa7b-11380_Prod_en-gb.png",
-   "prix": 119.99,
-   "normal": 119.99,
-   "pieces": 1015,
-   "age": "18+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "11391",
    "nom": "La tour de l’horloge",
    "theme": "LEGO® Icons",
@@ -1178,18 +1150,18 @@
    "nouveau": false
   },
   {
-   "num": "40860",
-   "nom": "Toy Story",
-   "theme": "BrickHeadz",
-   "url": "https://www.lego.com/fr-fr/product/toy-story-40860",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt9ee892fec335afa3/40860_Prod.png",
-   "prix": 39.99,
-   "normal": 39.99,
-   "pieces": 528,
-   "age": "10+",
+   "num": "11380",
+   "nom": "Le vélo de route",
+   "theme": "LEGO® Icons",
+   "url": "https://www.lego.com/fr-fr/product/road-bike-11380",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt9856b50107421ce5/blte9afc6fc58e0fa7b-11380_Prod_en-gb.png",
+   "prix": 119.99,
+   "normal": 119.99,
+   "pieces": 1015,
+   "age": "18+",
    "note": 5,
    "dispo": "E_AVAILABLE",
-   "nouveau": true
+   "nouveau": false
   },
   {
    "num": "31214",
@@ -1222,7 +1194,7 @@
   {
    "num": "10300",
    "nom": "La machine à remonter le temps de Retour vers le futur",
-   "theme": "LEGO® Icons",
+   "theme": "Creator Expert",
    "url": "https://www.lego.com/fr-fr/product/back-to-the-future-time-machine-10300",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt55fbccadb7d66885/10300.png",
    "prix": 199.99,
@@ -1246,6 +1218,20 @@
    "note": 5,
    "dispo": "E_AVAILABLE",
    "nouveau": false
+  },
+  {
+   "num": "40860",
+   "nom": "Toy Story",
+   "theme": "BrickHeadz",
+   "url": "https://www.lego.com/fr-fr/product/toy-story-40860",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt9ee892fec335afa3/40860_Prod.png",
+   "prix": 39.99,
+   "normal": 39.99,
+   "pieces": 528,
+   "age": "10+",
+   "note": 5,
+   "dispo": "E_AVAILABLE",
+   "nouveau": true
   },
   {
    "num": "72151",
@@ -1276,34 +1262,6 @@
    "nouveau": true
   },
   {
-   "num": "40820",
-   "nom": "Minifigurine du Père Noël grand format",
-   "theme": "Minifigures",
-   "url": "https://www.lego.com/fr-fr/product/up-scaled-santa-minifigure-40820",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltc307fd1f5230e03d/40820_Prod_en-gb.png",
-   "prix": 59.99,
-   "normal": 59.99,
-   "pieces": 761,
-   "age": "10+",
-   "note": 3.6,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "75461",
-   "nom": "Minifigurine de Dark Vador grand format",
-   "theme": "Star Wars™",
-   "url": "https://www.lego.com/fr-fr/product/up-scaled-darth-vader-minifigure-75461",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltb2efb2318d0ec931/blt5dd4a50337c9d86b-75461_Prod_en-gb.png",
-   "prix": 99.99,
-   "normal": 99.99,
-   "pieces": 1028,
-   "age": "10+",
-   "note": 4.4,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "42248",
    "nom": "Voiture Ferrari F80",
    "theme": "Technic",
@@ -1316,20 +1274,6 @@
    "note": null,
    "dispo": "D_COMING_SOON",
    "nouveau": true
-  },
-  {
-   "num": "11389",
-   "nom": "Projet Dernière Chance",
-   "theme": "LEGO® Icons",
-   "url": "https://www.lego.com/fr-fr/product/project-hail-mary-11389",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blteb6b17f3f4ae151d/bltfe9034ee5bed08f3-11389_Prod.png",
-   "prix": 109.99,
-   "normal": 109.99,
-   "pieces": 830,
-   "age": "18+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
   },
   {
    "num": "21062",
@@ -1360,6 +1304,20 @@
    "nouveau": false
   },
   {
+   "num": "40820",
+   "nom": "Minifigurine du Père Noël grand format",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/up-scaled-santa-minifigure-40820",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltc307fd1f5230e03d/40820_Prod_en-gb.png",
+   "prix": 59.99,
+   "normal": 59.99,
+   "pieces": 761,
+   "age": "10+",
+   "note": 3.6,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "75409",
    "nom": "Le vaisseau de classe Firespray de Jango Fett",
    "theme": "Star Wars™",
@@ -1370,6 +1328,34 @@
    "pieces": 2970,
    "age": "18+",
    "note": 4.9,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "75461",
+   "nom": "Minifigurine de Dark Vador grand format",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/up-scaled-darth-vader-minifigure-75461",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltb2efb2318d0ec931/blt5dd4a50337c9d86b-75461_Prod_en-gb.png",
+   "prix": 99.99,
+   "normal": 99.99,
+   "pieces": 1028,
+   "age": "10+",
+   "note": 4.4,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "11389",
+   "nom": "Projet Dernière Chance",
+   "theme": "LEGO® Icons",
+   "url": "https://www.lego.com/fr-fr/product/project-hail-mary-11389",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blteb6b17f3f4ae151d/bltfe9034ee5bed08f3-11389_Prod.png",
+   "prix": 109.99,
+   "normal": 109.99,
+   "pieces": 830,
+   "age": "18+",
+   "note": 5,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -1432,7 +1418,7 @@
   {
    "num": "75467",
    "nom": "Affiche du film Un nouvel espoir",
-   "theme": "Star Wars™",
+   "theme": "Art",
    "url": "https://www.lego.com/fr-fr/product/a-new-hope-movie-poster-75467",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt72c6294e4df5e58c/blt9a03b85917ffc00a-75467_Prod_en-gb.png",
    "prix": 299.99,
@@ -1442,20 +1428,6 @@
    "note": null,
    "dispo": "D_COMING_SOON",
    "nouveau": true
-  },
-  {
-   "num": "11374",
-   "nom": "Flipper d’arcade",
-   "theme": "LEGO® Icons",
-   "url": "https://www.lego.com/fr-fr/product/arcade-pinball-machine-11374",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt0634150317c9de3f/blte7ecfac1aa09d7c5-11374_Prod_en-gb.png",
-   "prix": 209.99,
-   "normal": 209.99,
-   "pieces": 2274,
-   "age": "18+",
-   "note": 4.9,
-   "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": false
   },
   {
    "num": "10329",
@@ -1483,6 +1455,20 @@
    "age": "18+",
    "note": 5,
    "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "11374",
+   "nom": "Flipper d’arcade",
+   "theme": "LEGO® Icons",
+   "url": "https://www.lego.com/fr-fr/product/arcade-pinball-machine-11374",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt0634150317c9de3f/blte7ecfac1aa09d7c5-11374_Prod_en-gb.png",
+   "prix": 209.99,
+   "normal": 209.99,
+   "pieces": 2274,
+   "age": "18+",
+   "note": 4.9,
+   "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
   },
   {
@@ -1530,7 +1516,7 @@
   {
    "num": "11370",
    "nom": "Stranger Things : la Maison Creel",
-   "theme": "Stranger Things",
+   "theme": "LEGO® Icons",
    "url": "https://www.lego.com/fr-fr/product/stranger-things-the-creel-house-11370",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt8170cb2935ea6596/11370_Prod_en-gb.png",
    "prix": 279.99,
@@ -1598,20 +1584,6 @@
    "nouveau": false
   },
   {
-   "num": "40809",
-   "nom": "La maison en pain d’épices festive",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/festive-gingerbread-house-40809",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltb7a1123d80cfb95b/40809_Prod_en-gb.png",
-   "prix": 39.99,
-   "normal": 39.99,
-   "pieces": 498,
-   "age": "10+",
-   "note": 4.4,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "72423",
    "nom": "Shrek, l’Âne et le Chat Potté",
    "theme": null,
@@ -1626,6 +1598,20 @@
    "nouveau": false
   },
   {
+   "num": "40809",
+   "nom": "La maison en pain d’épices festive",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/festive-gingerbread-house-40809",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltb7a1123d80cfb95b/40809_Prod_en-gb.png",
+   "prix": 39.99,
+   "normal": 39.99,
+   "pieces": 498,
+   "age": "10+",
+   "note": 4.4,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "77243",
    "nom": "Voiture F1® Oracle Red Bull Racing RB20",
    "theme": "Speed Champions",
@@ -1636,20 +1622,6 @@
    "pieces": 251,
    "age": "18+",
    "note": 4.8,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "11381",
-   "nom": "Jaguar E-Type",
-   "theme": "LEGO® Icons",
-   "url": "https://www.lego.com/fr-fr/product/jaguar-e-type-11381",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt2548c675c5013fce/bltd7618c334ab0fcf6-11381_Prod_en-gb.png",
-   "prix": 139.99,
-   "normal": 139.99,
-   "pieces": 1673,
-   "age": "18+",
-   "note": 3.8,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -1724,6 +1696,20 @@
    "nouveau": false
   },
   {
+   "num": "11381",
+   "nom": "Jaguar E-Type",
+   "theme": "LEGO® Icons",
+   "url": "https://www.lego.com/fr-fr/product/jaguar-e-type-11381",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt2548c675c5013fce/bltd7618c334ab0fcf6-11381_Prod_en-gb.png",
+   "prix": 139.99,
+   "normal": 139.99,
+   "pieces": 1673,
+   "age": "18+",
+   "note": 3.8,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "21368",
    "nom": "Peanuts : la niche de Snoopy",
    "theme": "Ideas",
@@ -1735,20 +1721,6 @@
    "age": "18+",
    "note": 4.9,
    "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "43302",
-   "nom": "Main Street, U.S.A.",
-   "theme": "Disney™",
-   "url": "https://www.lego.com/fr-fr/product/main-street-usa-43302",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt4084399ce5ccfe6b/43302_Prod.png",
-   "prix": 349.99,
-   "normal": 349.99,
-   "pieces": 3899,
-   "age": "18+",
-   "note": 3.4,
-   "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
   },
   {
@@ -1794,16 +1766,16 @@
    "nouveau": false
   },
   {
-   "num": "21330",
-   "nom": "LEGO® Ideas Maman, j’ai raté l’avion !",
-   "theme": "Ideas",
-   "url": "https://www.lego.com/fr-fr/product/lego-ideas-home-alone-21330",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt0ba2da641d7f0426/21330_prod.png",
-   "prix": 299.99,
-   "normal": 299.99,
-   "pieces": 3955,
+   "num": "43302",
+   "nom": "Main Street, U.S.A.",
+   "theme": "Disney™",
+   "url": "https://www.lego.com/fr-fr/product/main-street-usa-43302",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt4084399ce5ccfe6b/43302_Prod.png",
+   "prix": 349.99,
+   "normal": 349.99,
+   "pieces": 3899,
    "age": "18+",
-   "note": 4.8,
+   "note": 3.4,
    "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
   },
@@ -1819,6 +1791,20 @@
    "age": "18+",
    "note": 4.9,
    "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "21330",
+   "nom": "LEGO® Ideas Maman, j’ai raté l’avion !",
+   "theme": "Ideas",
+   "url": "https://www.lego.com/fr-fr/product/lego-ideas-home-alone-21330",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt0ba2da641d7f0426/21330_prod.png",
+   "prix": 299.99,
+   "normal": 299.99,
+   "pieces": 3955,
+   "age": "18+",
+   "note": 4.8,
+   "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
   },
   {
@@ -1892,9 +1878,23 @@
    "nouveau": false
   },
   {
+   "num": "10358",
+   "nom": "Transformers : Soundwave",
+   "theme": "LEGO® Icons",
+   "url": "https://www.lego.com/fr-fr/product/transformers-soundwave-10358",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltf513a3746b8267e9/10358_Prod_en-gb.png",
+   "prix": 179.99,
+   "normal": 179.99,
+   "pieces": 1505,
+   "age": "18+",
+   "note": 4.7,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "40868",
    "nom": "Minifigurine de Red grand format",
-   "theme": "Minifigures",
+   "theme": null,
    "url": "https://www.lego.com/fr-fr/product/up-scaled-red-minifigure-40868",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt7c48475d7dbfec5d/bltb704864bcbaae140-40868_Prod_en-gb.png",
    "prix": 79.99,
@@ -1920,23 +1920,9 @@
    "nouveau": false
   },
   {
-   "num": "10358",
-   "nom": "Transformers : Soundwave",
-   "theme": "LEGO® Icons",
-   "url": "https://www.lego.com/fr-fr/product/transformers-soundwave-10358",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltf513a3746b8267e9/10358_Prod_en-gb.png",
-   "prix": 179.99,
-   "normal": 179.99,
-   "pieces": 1505,
-   "age": "18+",
-   "note": 4.7,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "11373",
    "nom": "Le Seigneur des Anneaux : le casque de Sauron",
-   "theme": "LEGO® Icons",
+   "theme": "Lord of the Rings™",
    "url": "https://www.lego.com/fr-fr/product/the-lord-of-the-rings-saurons-helmet-11373",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt2b9cea17b647aa44/blt3741cf2d0a12aa6a-11373_Prod_en-gb.png",
    "prix": 74.99,
@@ -1990,20 +1976,6 @@
    "nouveau": false
   },
   {
-   "num": "40955",
-   "nom": "Le porte-conteneurs Maersk à double carburant",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/maersk-dual-fuel-container-vessel-40955",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt67300c70f0d94449/bltc4e81aefa63718a7-40955_Prod_en-gb.png",
-   "prix": 149.99,
-   "normal": 149.99,
-   "pieces": 1516,
-   "age": "12+",
-   "note": 3.8,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "77985",
    "nom": "Les fossiles de dinosaure : le tricératops",
    "theme": "Jurassic World™",
@@ -2013,6 +1985,34 @@
    "normal": 99.99,
    "pieces": 1154,
    "age": "18+",
+   "note": 3.8,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "75458",
+   "nom": "Le casque de pilote d’AT-RT des Vestiges de l'Empire",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/imperial-remnant-at-rt-driver-helmet-75458",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt7116abf29dcb23bc/blt867ce7d8ae18e66a-75458_Prod_en-gb.png",
+   "prix": 69.99,
+   "normal": 69.99,
+   "pieces": 775,
+   "age": "18+",
+   "note": 4.7,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "40955",
+   "nom": "Le porte-conteneurs Maersk à double carburant",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/maersk-dual-fuel-container-vessel-40955",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt67300c70f0d94449/bltc4e81aefa63718a7-40955_Prod_en-gb.png",
+   "prix": 149.99,
+   "normal": 149.99,
+   "pieces": 1516,
+   "age": "12+",
    "note": 3.8,
    "dispo": "E_AVAILABLE",
    "nouveau": false
@@ -2032,14 +2032,14 @@
    "nouveau": false
   },
   {
-   "num": "75458",
-   "nom": "Le casque de pilote d’AT-RT des Vestiges de l'Empire",
-   "theme": "Star Wars™",
-   "url": "https://www.lego.com/fr-fr/product/imperial-remnant-at-rt-driver-helmet-75458",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt7116abf29dcb23bc/blt867ce7d8ae18e66a-75458_Prod_en-gb.png",
-   "prix": 69.99,
-   "normal": 69.99,
-   "pieces": 775,
+   "num": "76354",
+   "nom": "L’héliporteur du SHIELD",
+   "theme": "Marvel",
+   "url": "https://www.lego.com/fr-fr/product/shield-helicarrier-76354",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltc34bd434ae9d23cb/blt5ec263941edf7bdd-76354_Prod_en-gb.png",
+   "prix": 369.99,
+   "normal": 369.99,
+   "pieces": 3057,
    "age": "18+",
    "note": 4.7,
    "dispo": "E_AVAILABLE",
@@ -2057,20 +2057,6 @@
    "age": "18+",
    "note": 4.9,
    "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": false
-  },
-  {
-   "num": "76354",
-   "nom": "L’héliporteur du SHIELD",
-   "theme": "Marvel",
-   "url": "https://www.lego.com/fr-fr/product/shield-helicarrier-76354",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltc34bd434ae9d23cb/blt5ec263941edf7bdd-76354_Prod_en-gb.png",
-   "prix": 369.99,
-   "normal": 369.99,
-   "pieces": 3057,
-   "age": "18+",
-   "note": 4.7,
-   "dispo": "E_AVAILABLE",
    "nouveau": false
   },
   {
@@ -2202,7 +2188,7 @@
   {
    "num": "40460",
    "nom": "Les roses",
-   "theme": "Botanicals",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/roses-40460",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt72c6ccfea328f822/40460_Prod.png",
    "prix": 14.99,
@@ -2284,20 +2270,6 @@
    "nouveau": false
   },
   {
-   "num": "75478",
-   "nom": "Le chasseur Y-Wing de l'Alliance Rebelle",
-   "theme": "Star Wars™",
-   "url": "https://www.lego.com/fr-fr/product/rebel-y-wing-starfighter-75478",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt8f1bd63e9fbf53e1/blt8c0c79883d631ab6-75478_Prod_en-gb.png",
-   "prix": 79.99,
-   "normal": 79.99,
-   "pieces": 676,
-   "age": "8+",
-   "note": null,
-   "dispo": "E_AVAILABLE",
-   "nouveau": true
-  },
-  {
    "num": "75441",
    "nom": "Le croiseur d’assaut de classe Venator",
    "theme": "Star Wars™",
@@ -2312,29 +2284,15 @@
    "nouveau": false
   },
   {
-   "num": "31376",
-   "nom": "L’adorable hamster et la fleur",
-   "theme": "Creator 3-en-1",
-   "url": "https://www.lego.com/fr-fr/product/cute-hamster-with-a-flower-31376",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltf4fc9903a4b8e55b/31376_Prod_Crop.png",
-   "prix": 9.99,
-   "normal": 9.99,
-   "pieces": 166,
-   "age": "7+",
-   "note": 4.8,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "40977",
-   "nom": "Les cœurs d’amour",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/hearts-of-love-40977",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltc9e8ea35e05be647/blt2367522d674cb48d-40977_Prod_en-gb.png",
-   "prix": 12.99,
-   "normal": 12.99,
-   "pieces": 158,
-   "age": "9+",
+   "num": "75478",
+   "nom": "Le chasseur Y-Wing de l'Alliance Rebelle",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/rebel-y-wing-starfighter-75478",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt8f1bd63e9fbf53e1/blt8c0c79883d631ab6-75478_Prod_en-gb.png",
+   "prix": 79.99,
+   "normal": 79.99,
+   "pieces": 676,
+   "age": "8+",
    "note": null,
    "dispo": "E_AVAILABLE",
    "nouveau": true
@@ -2368,6 +2326,34 @@
    "nouveau": false
   },
   {
+   "num": "31376",
+   "nom": "L’adorable hamster et la fleur",
+   "theme": "Creator 3-en-1",
+   "url": "https://www.lego.com/fr-fr/product/cute-hamster-with-a-flower-31376",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltf4fc9903a4b8e55b/31376_Prod_Crop.png",
+   "prix": 9.99,
+   "normal": 9.99,
+   "pieces": 166,
+   "age": "7+",
+   "note": 4.8,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "40977",
+   "nom": "Les cœurs d’amour",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/hearts-of-love-40977",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltc9e8ea35e05be647/blt2367522d674cb48d-40977_Prod_en-gb.png",
+   "prix": 12.99,
+   "normal": 12.99,
+   "pieces": 158,
+   "age": "9+",
+   "note": null,
+   "dispo": "E_AVAILABLE",
+   "nouveau": true
+  },
+  {
    "num": "77256",
    "nom": "La machine à remonter le temps de Retour vers le futur",
    "theme": "Speed Champions",
@@ -2392,20 +2378,6 @@
    "pieces": 693,
    "age": "18+",
    "note": 4.6,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "42239",
-   "nom": "Batmobile™ Tumbler",
-   "theme": "Technic",
-   "url": "https://www.lego.com/fr-fr/product/batmobile-tumbler-42239",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt0aa9f1c9bd984f96/42239_Prod.png",
-   "prix": 189.99,
-   "normal": 189.99,
-   "pieces": 719,
-   "age": "12+",
-   "note": 4.9,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -2438,6 +2410,20 @@
    "nouveau": false
   },
   {
+   "num": "42239",
+   "nom": "Batmobile™ Tumbler",
+   "theme": "DC",
+   "url": "https://www.lego.com/fr-fr/product/batmobile-tumbler-42239",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt0aa9f1c9bd984f96/42239_Prod.png",
+   "prix": 189.99,
+   "normal": 189.99,
+   "pieces": 719,
+   "age": "12+",
+   "note": 4.9,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "75482",
    "nom": "Minifigurine grand format de Luke Skywalker™",
    "theme": "Minifigures",
@@ -2454,7 +2440,7 @@
   {
    "num": "40880",
    "nom": "Avengers : Doomsday Héros et méchant",
-   "theme": "BrickHeadz",
+   "theme": "Marvel",
    "url": "https://www.lego.com/fr-fr/product/avengers-doomsday-heroes-villain-40880",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt8fc1f4281e1074ff/40880_Prod.png",
    "prix": 39.99,
@@ -2476,6 +2462,62 @@
    "pieces": 1420,
    "age": "18+",
    "note": 4.7,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "43008",
+   "nom": "Nike Dunk x LEGO® Set",
+   "theme": "Nike",
+   "url": "https://www.lego.com/fr-fr/product/nike-dunk-x-lego-set-43008",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt5b061e2e8906b99a/43008_Prod_en-gb.png",
+   "prix": 99.99,
+   "normal": 99.99,
+   "pieces": 1180,
+   "age": "10+",
+   "note": 5,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "11379",
+   "nom": "La librairie : book nook",
+   "theme": "LEGO® Icons",
+   "url": "https://www.lego.com/fr-fr/product/bookstore-book-nook-11379",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt93b12260f66cd50b/11379_Prod.png",
+   "prix": 129.99,
+   "normal": 129.99,
+   "pieces": 1690,
+   "age": "18+",
+   "note": 5,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": false
+  },
+  {
+   "num": "11508",
+   "nom": "Marguerites",
+   "theme": "Botanicals",
+   "url": "https://www.lego.com/fr-fr/product/daisies-11508",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt515cd2564f9b2dcf/11508_Prod_en-gb.png",
+   "prix": 14.99,
+   "normal": 14.99,
+   "pieces": 133,
+   "age": "9+",
+   "note": 4.8,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "75639",
+   "nom": "Le bateau pirate Vogue Merry",
+   "theme": "One Piece",
+   "url": "https://www.lego.com/fr-fr/product/the-going-merry-pirate-ship-75639",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png",
+   "prix": 129.99,
+   "normal": 129.99,
+   "pieces": 1376,
+   "age": "10+",
+   "note": 4.5,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -2504,62 +2546,6 @@
    "pieces": 793,
    "age": "10+",
    "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "43008",
-   "nom": "Nike Dunk x LEGO® Set",
-   "theme": "Nike",
-   "url": "https://www.lego.com/fr-fr/product/nike-dunk-x-lego-set-43008",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt5b061e2e8906b99a/43008_Prod_en-gb.png",
-   "prix": 99.99,
-   "normal": 99.99,
-   "pieces": 1180,
-   "age": "10+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "11508",
-   "nom": "Marguerites",
-   "theme": "Botanicals",
-   "url": "https://www.lego.com/fr-fr/product/daisies-11508",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt515cd2564f9b2dcf/11508_Prod_en-gb.png",
-   "prix": 14.99,
-   "normal": 14.99,
-   "pieces": 133,
-   "age": "9+",
-   "note": 4.8,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "11379",
-   "nom": "La librairie : book nook",
-   "theme": "LEGO® Icons",
-   "url": "https://www.lego.com/fr-fr/product/bookstore-book-nook-11379",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt93b12260f66cd50b/11379_Prod.png",
-   "prix": 129.99,
-   "normal": 129.99,
-   "pieces": 1690,
-   "age": "18+",
-   "note": 5,
-   "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": false
-  },
-  {
-   "num": "75639",
-   "nom": "Le bateau pirate Vogue Merry",
-   "theme": "One Piece",
-   "url": "https://www.lego.com/fr-fr/product/the-going-merry-pirate-ship-75639",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png",
-   "prix": 129.99,
-   "normal": 129.99,
-   "pieces": 1376,
-   "age": "10+",
-   "note": 4.5,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -2606,20 +2592,6 @@
    "nouveau": true
   },
   {
-   "num": "60508",
-   "nom": "Le braquage du train de police",
-   "theme": "City",
-   "url": "https://www.lego.com/fr-fr/product/police-train-heist-60508",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltede96bac05a716d0/60508_Prod.png",
-   "prix": 199.99,
-   "normal": 199.99,
-   "pieces": 1313,
-   "age": "7+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "40569",
    "nom": "Carte postale de Londres",
    "theme": "Autre",
@@ -2662,6 +2634,34 @@
    "nouveau": false
   },
   {
+   "num": "60508",
+   "nom": "Le braquage du train de police",
+   "theme": "City",
+   "url": "https://www.lego.com/fr-fr/product/police-train-heist-60508",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltede96bac05a716d0/60508_Prod.png",
+   "prix": 199.99,
+   "normal": 199.99,
+   "pieces": 1313,
+   "age": "7+",
+   "note": 5,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "21351",
+   "nom": "L'Étrange Noël de Monsieur Jack - Disney Tim Burton",
+   "theme": "Ideas",
+   "url": "https://www.lego.com/fr-fr/product/disney-tim-burtons-the-nightmare-before-christmas-21351",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png",
+   "prix": 199.99,
+   "normal": 199.99,
+   "pieces": 2193,
+   "age": "18+",
+   "note": 4.8,
+   "dispo": "K_SOLD_OUT",
+   "nouveau": false
+  },
+  {
    "num": "42233",
    "nom": "Série 1, Machines puissantes",
    "theme": "Technic",
@@ -2692,7 +2692,7 @@
   {
    "num": "40725",
    "nom": "Les fleurs de cerisier",
-   "theme": "Botanicals",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/cherry-blossoms-40725",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltf876ca701fbacd4a/40725.png",
    "prix": 14.99,
@@ -2701,20 +2701,6 @@
    "age": "8+",
    "note": 4.9,
    "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "21351",
-   "nom": "L'Étrange Noël de Monsieur Jack - Disney Tim Burton",
-   "theme": "Disney™",
-   "url": "https://www.lego.com/fr-fr/product/disney-tim-burtons-the-nightmare-before-christmas-21351",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png",
-   "prix": 199.99,
-   "normal": 199.99,
-   "pieces": 2193,
-   "age": "18+",
-   "note": 4.8,
-   "dispo": "K_SOLD_OUT",
    "nouveau": false
   },
   {
@@ -2774,20 +2760,6 @@
    "nouveau": false
   },
   {
-   "num": "40865",
-   "nom": "Buddy l’elfe",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/buddy-the-elf-40865",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltfba21087bfe92f42/blt2b3eb4df7154d352-40865_Prod_en-gb.png",
-   "prix": 39.99,
-   "normal": 39.99,
-   "pieces": 713,
-   "age": "12+",
-   "note": 4.6,
-   "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": false
-  },
-  {
    "num": "11514",
    "nom": "Les cosmos",
    "theme": "Botanicals",
@@ -2804,7 +2776,7 @@
   {
    "num": "43026",
    "nom": "Set Nike Air Force 1 x LEGO®",
-   "theme": "Nike",
+   "theme": "LEGO® Editions",
    "url": "https://www.lego.com/fr-fr/product/nike-air-force-1-x-lego-set-43026",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt74e46e334af2481a/43026_Prod.png",
    "prix": 99.99,
@@ -2886,34 +2858,6 @@
    "nouveau": true
   },
   {
-   "num": "11536",
-   "nom": "Capucines",
-   "theme": "Botanicals",
-   "url": "https://www.lego.com/fr-fr/product/nasturtium-flowers-11536",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt1dece3f1a1d25e3e/bltc8620f4b8633d691-11536_Prod_en-gb.png",
-   "prix": 4.99,
-   "normal": 4.99,
-   "pieces": 75,
-   "age": "8+",
-   "note": null,
-   "dispo": "E_AVAILABLE",
-   "nouveau": true
-  },
-  {
-   "num": "11534",
-   "nom": "Jacinthes des bois",
-   "theme": "Botanicals",
-   "url": "https://www.lego.com/fr-fr/product/bluebell-flowers-11534",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blta66c75eecfd92ef7/bltba7f52006c9473f4-11534_Prod_en-gb.png",
-   "prix": 4.99,
-   "normal": 4.99,
-   "pieces": 57,
-   "age": "8+",
-   "note": null,
-   "dispo": "E_AVAILABLE",
-   "nouveau": true
-  },
-  {
    "num": "21034",
    "nom": "Londres",
    "theme": "Architecture",
@@ -2926,6 +2870,20 @@
    "note": 4.2,
    "dispo": "E_AVAILABLE",
    "nouveau": false
+  },
+  {
+   "num": "11536",
+   "nom": "Capucines",
+   "theme": "Botanicals",
+   "url": "https://www.lego.com/fr-fr/product/nasturtium-flowers-11536",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt1dece3f1a1d25e3e/bltc8620f4b8633d691-11536_Prod_en-gb.png",
+   "prix": 4.99,
+   "normal": 4.99,
+   "pieces": 75,
+   "age": "8+",
+   "note": null,
+   "dispo": "E_AVAILABLE",
+   "nouveau": true
   },
   {
    "num": "31218",
@@ -2942,6 +2900,20 @@
    "nouveau": false
   },
   {
+   "num": "11534",
+   "nom": "Jacinthes des bois",
+   "theme": "Botanicals",
+   "url": "https://www.lego.com/fr-fr/product/bluebell-flowers-11534",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blta66c75eecfd92ef7/bltba7f52006c9473f4-11534_Prod_en-gb.png",
+   "prix": 4.99,
+   "normal": 4.99,
+   "pieces": 57,
+   "age": "8+",
+   "note": null,
+   "dispo": "E_AVAILABLE",
+   "nouveau": true
+  },
+  {
    "num": "11533",
    "nom": "Fleurs de mauve",
    "theme": "Botanicals",
@@ -2954,6 +2926,20 @@
    "note": null,
    "dispo": "E_AVAILABLE",
    "nouveau": true
+  },
+  {
+   "num": "40865",
+   "nom": "Buddy l’elfe",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/buddy-the-elf-40865",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltfba21087bfe92f42/blt2b3eb4df7154d352-40865_Prod_en-gb.png",
+   "prix": 39.99,
+   "normal": 39.99,
+   "pieces": 713,
+   "age": "12+",
+   "note": 4.6,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": false
   },
   {
    "num": "11511",
@@ -3010,20 +2996,6 @@
    "note": 4.8,
    "dispo": "E_AVAILABLE",
    "nouveau": false
-  },
-  {
-   "num": "72056",
-   "nom": "Luigi contre Bowser Jr.",
-   "theme": "LEGO® Super Mario™",
-   "url": "https://www.lego.com/fr-fr/product/mario-kart-luigi-bowser-jrs-race-72056",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt6009fd3beca49464/72056_Prod.png",
-   "prix": 29.99,
-   "normal": 29.99,
-   "pieces": 104,
-   "age": "4+",
-   "note": null,
-   "dispo": "E_AVAILABLE",
-   "nouveau": true
   },
   {
    "num": "11518",
@@ -3112,7 +3084,7 @@
   {
    "num": "40674",
    "nom": "Stitch",
-   "theme": "BrickHeadz",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/stitch-40674",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt2a6bae345f3aa198/40674.png",
    "prix": 12.99,
@@ -3182,7 +3154,7 @@
   {
    "num": "11206",
    "nom": "Spidey sur sa moto contre Rhino",
-   "theme": "Spider-Man",
+   "theme": "Marvel",
    "url": "https://www.lego.com/fr-fr/product/spidey-on-his-motorcycle-vs-rhino-11206",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt3e2e67d5f867f8b6/11206_Prod_en-gb.png",
    "prix": 9.99,
@@ -3196,7 +3168,7 @@
   {
    "num": "40992",
    "nom": "Figurines de Harry, Drago et Hagrid™",
-   "theme": "BrickHeadz",
+   "theme": "Harry Potter™",
    "url": "https://www.lego.com/fr-fr/product/harry-draco-and-hagrid-figures-40992",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt52be20383b0a8aa7/blt7d74668d4be03810-40992_Prod_en-gb.png",
    "prix": 24.99,
@@ -3432,20 +3404,6 @@
    "nouveau": false
   },
   {
-   "num": "72060",
-   "nom": "Mario de feu au château de Bowser",
-   "theme": "LEGO® Super Mario™",
-   "url": "https://www.lego.com/fr-fr/product/fire-mario-bowsers-castle-72060",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt7f1dff380bb78179/72060_Prod.png",
-   "prix": 99.99,
-   "normal": 99.99,
-   "pieces": 850,
-   "age": "8+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": true
-  },
-  {
    "num": "34102",
    "nom": "Sunnii, le lapin jardinier",
    "theme": "LEGO® Cutelings",
@@ -3504,7 +3462,7 @@
   {
    "num": "34101",
    "nom": "Melodii, la licorne mélomane",
-   "theme": "LEGO® Cutelings",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/melodii-music-unicorn-34101",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltc2407b0c19ab19e0/blt62806992892d0d54-34101_Prod_en-gb.png",
    "prix": 19.99,
@@ -3836,6 +3794,20 @@
    "note": null,
    "dispo": "E_AVAILABLE",
    "nouveau": true
+  },
+  {
+   "num": "11512",
+   "nom": "Pothos doré tombant",
+   "theme": "Botanicals",
+   "url": "https://www.lego.com/fr-fr/product/hanging-golden-pothos-11512",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt621a9fb4f7d5deba/bltc8cac287dd2bee85-11512_Prod_en-gb.png",
+   "prix": 59.99,
+   "normal": 59.99,
+   "pieces": 372,
+   "age": "18+",
+   "note": 4.5,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": false
   },
   {
    "num": "31403",
@@ -4202,20 +4174,6 @@
    "nouveau": true
   },
   {
-   "num": "60535",
-   "nom": "Commissariat de police modulaire",
-   "theme": "City",
-   "url": "https://www.lego.com/fr-fr/product/modular-police-station-with-police-car-60535",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltcf2140afb69ae290/blt3440c0d7697ec49e-60535_Prod_en-gb.png",
-   "prix": 99.99,
-   "normal": 99.99,
-   "pieces": 1124,
-   "age": "7+",
-   "note": null,
-   "dispo": "E_AVAILABLE",
-   "nouveau": true
-  },
-  {
    "num": "60534",
    "nom": "Le camion de police et sa voiture",
    "theme": "City",
@@ -4384,6 +4342,20 @@
    "nouveau": true
   },
   {
+   "num": "11522",
+   "nom": "Bouquet de fleurs aux couleurs pastel",
+   "theme": "Botanicals",
+   "url": "https://www.lego.com/fr-fr/product/perfectly-pastel-flower-bouquet-11522",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt66feafa0951083d0/blt519178e53bea72b1-11522_Prod_en-gb.png",
+   "prix": 59.99,
+   "normal": 59.99,
+   "pieces": 650,
+   "age": "18+",
+   "note": null,
+   "dispo": "A_PRE_ORDER_FOR_DATE",
+   "nouveau": true
+  },
+  {
    "num": "42714",
    "nom": "Le cupcake de fête d’anniversaire",
    "theme": "Friends",
@@ -4437,20 +4409,6 @@
    "age": "2+",
    "note": null,
    "dispo": "E_AVAILABLE",
-   "nouveau": true
-  },
-  {
-   "num": "11522",
-   "nom": "Bouquet de fleurs aux couleurs pastel",
-   "theme": "Botanicals",
-   "url": "https://www.lego.com/fr-fr/product/perfectly-pastel-flower-bouquet-11522",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt66feafa0951083d0/blt519178e53bea72b1-11522_Prod_en-gb.png",
-   "prix": 59.99,
-   "normal": 59.99,
-   "pieces": 650,
-   "age": "18+",
-   "note": null,
-   "dispo": "A_PRE_ORDER_FOR_DATE",
    "nouveau": true
   },
   {
@@ -4733,17 +4691,17 @@
    "nouveau": false
   },
   {
-   "num": "31388",
-   "nom": "Animaux sauvages : la famille de koalas",
-   "theme": "Creator 3-en-1",
-   "url": "https://www.lego.com/fr-fr/product/wild-animals-family-of-koalas-31388",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltf766834ceddecb3b/bltdbe92b725c4d93ff-31388_Prod_en-gb.png",
-   "prix": 119.99,
-   "normal": 119.99,
-   "pieces": 1536,
-   "age": "10+",
+   "num": "10374",
+   "nom": "Bouquet de roses roses",
+   "theme": "Botanicals",
+   "url": "https://www.lego.com/fr-fr/product/bouquet-of-pink-roses-10374",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt0afd56c00e0b0970/10374_Prod_en-gb.png",
+   "prix": 59.99,
+   "normal": 59.99,
+   "pieces": 789,
+   "age": "18+",
    "note": 5,
-   "dispo": "F_BACKORDER_FOR_DATE",
+   "dispo": "E_AVAILABLE",
    "nouveau": false
   },
   {
@@ -4761,20 +4719,6 @@
    "nouveau": true
   },
   {
-   "num": "10374",
-   "nom": "Bouquet de roses roses",
-   "theme": "Botanicals",
-   "url": "https://www.lego.com/fr-fr/product/bouquet-of-pink-roses-10374",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt0afd56c00e0b0970/10374_Prod_en-gb.png",
-   "prix": 59.99,
-   "normal": 59.99,
-   "pieces": 789,
-   "age": "18+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "77241",
    "nom": "Honda S2000 2 Fast 2 Furious",
    "theme": "Speed Champions",
@@ -4785,20 +4729,6 @@
    "pieces": 300,
    "age": "9+",
    "note": 4.7,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "75456",
-   "nom": "Le calendrier de l’Avent 2026",
-   "theme": "Star Wars™",
-   "url": "https://www.lego.com/fr-fr/product/advent-calendar-2026-75456",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltc5633fee6fa8abc1/blt691e598d84db744d-75456_Prod_en-gb.png",
-   "prix": 34.99,
-   "normal": 34.99,
-   "pieces": 293,
-   "age": "6+",
-   "note": 5,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -4831,20 +4761,6 @@
    "nouveau": false
   },
   {
-   "num": "76462",
-   "nom": "Le blason des maisons de Poudlard",
-   "theme": "Harry Potter™",
-   "url": "https://www.lego.com/fr-fr/product/hogwarts-house-crest-76462",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltd44742be587c1885/blt8109326057a1ec3f-76462_Prod_en-gb.png",
-   "prix": 49.99,
-   "normal": 49.99,
-   "pieces": 545,
-   "age": "12+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "10369",
    "nom": "Les fleurs de prunier",
    "theme": "Botanicals",
@@ -4855,6 +4771,20 @@
    "pieces": 327,
    "age": "18+",
    "note": 4.9,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "76462",
+   "nom": "Le blason des maisons de Poudlard",
+   "theme": "Harry Potter™",
+   "url": "https://www.lego.com/fr-fr/product/hogwarts-house-crest-76462",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltd44742be587c1885/blt8109326057a1ec3f-76462_Prod_en-gb.png",
+   "prix": 49.99,
+   "normal": 49.99,
+   "pieces": 545,
+   "age": "12+",
+   "note": 5,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
@@ -4884,6 +4814,20 @@
    "age": "9+",
    "note": 4.8,
    "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "31388",
+   "nom": "Animaux sauvages : la famille de koalas",
+   "theme": "Creator 3-en-1",
+   "url": "https://www.lego.com/fr-fr/product/wild-animals-family-of-koalas-31388",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltf766834ceddecb3b/bltdbe92b725c4d93ff-31388_Prod_en-gb.png",
+   "prix": 119.99,
+   "normal": 119.99,
+   "pieces": 1536,
+   "age": "10+",
+   "note": 5,
+   "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
   },
   {
@@ -4973,7 +4917,7 @@
   {
    "num": "40524",
    "nom": "Tournesols",
-   "theme": "Botanicals",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/sunflowers-40524",
    "img": "https://www.lego.com/cdn/cs/set/assets/blteb14e8c6c9e027df/40524.png",
    "prix": 14.99,
@@ -4997,6 +4941,20 @@
    "note": null,
    "dispo": "E_AVAILABLE",
    "nouveau": true
+  },
+  {
+   "num": "75456",
+   "nom": "Le calendrier de l’Avent 2026",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/advent-calendar-2026-75456",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltc5633fee6fa8abc1/blt691e598d84db744d-75456_Prod_en-gb.png",
+   "prix": 34.99,
+   "normal": 34.99,
+   "pieces": 293,
+   "age": "6+",
+   "note": 5,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
   },
   {
    "num": "60527",
@@ -5265,20 +5223,6 @@
    "nouveau": false
   },
   {
-   "num": "76334",
-   "nom": "Le combat légendaire entre Spider-Man et Sandman",
-   "theme": "Marvel",
-   "url": "https://www.lego.com/fr-fr/product/epic-battle-spider-man-vs-sandman-76334",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt8596d885c652914b/76334_Prod_en-gb.png",
-   "prix": 24.99,
-   "normal": 24.99,
-   "pieces": 201,
-   "age": "9+",
-   "note": 3,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "42235",
    "nom": "Voiture Ferrari 488 Pista",
    "theme": "Technic",
@@ -5431,20 +5375,6 @@
    "nouveau": false
   },
   {
-   "num": "10788",
-   "nom": "La maison magique de Gabby",
-   "theme": "LEGO® Gabby et la maison magique",
-   "url": "https://www.lego.com/fr-fr/product/gabbys-dollhouse-10788",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltd72eccb2d4ece270/10788.png",
-   "prix": 79.99,
-   "normal": 79.99,
-   "pieces": 498,
-   "age": "4+",
-   "note": 4.8,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "76333",
    "nom": "La Batmobile™ de Batman & Robin™",
    "theme": "Batman™",
@@ -5473,6 +5403,20 @@
    "nouveau": false
   },
   {
+   "num": "10788",
+   "nom": "La maison magique de Gabby",
+   "theme": "LEGO® Gabby et la maison magique",
+   "url": "https://www.lego.com/fr-fr/product/gabbys-dollhouse-10788",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltd72eccb2d4ece270/10788.png",
+   "prix": 79.99,
+   "normal": 79.99,
+   "pieces": 498,
+   "age": "4+",
+   "note": 4.8,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "43307",
    "nom": "Alien et la fusée Pizza Planet",
    "theme": "Disney™",
@@ -5485,6 +5429,20 @@
    "note": 4.7,
    "dispo": "E_AVAILABLE",
    "nouveau": false
+  },
+  {
+   "num": "67006",
+   "nom": "Panorama de Marvel",
+   "theme": "Marvel",
+   "url": "https://www.lego.com/fr-fr/product/the-marvel-skyline-67006",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltd9ed9c36c7d0f620/blt040f3d56eb77d555-67006_Prod_en-gb.png",
+   "prix": 99.99,
+   "normal": 99.99,
+   "pieces": 1261,
+   "age": "18+",
+   "note": 4.8,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": true
   },
   {
    "num": "42241",
@@ -5513,20 +5471,6 @@
    "note": 4.6,
    "dispo": "E_AVAILABLE",
    "nouveau": false
-  },
-  {
-   "num": "67006",
-   "nom": "Panorama de Marvel",
-   "theme": "Marvel",
-   "url": "https://www.lego.com/fr-fr/product/the-marvel-skyline-67006",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltd9ed9c36c7d0f620/blt040f3d56eb77d555-67006_Prod_en-gb.png",
-   "prix": 99.99,
-   "normal": 99.99,
-   "pieces": 1261,
-   "age": "18+",
-   "note": 4.8,
-   "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": true
   },
   {
    "num": "42229",
@@ -5895,7 +5839,7 @@
   {
    "num": "40859",
    "nom": "Figurines de Superman™ et Batman™ Âge d’or",
-   "theme": "BrickHeadz",
+   "theme": "DC",
    "url": "https://www.lego.com/fr-fr/product/golden-age-superman-and-batman-figures-40859",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt52848b506011af0a/bltb213baf82cc46073-40859_Prod.png",
    "prix": 24.99,
@@ -5937,7 +5881,7 @@
   {
    "num": "40752",
    "nom": "Carl, Russell et Kevin",
-   "theme": "BrickHeadz",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/carl-russell-kevin-40752",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt2825af1e70602e58/40752.png",
    "prix": 24.99,
@@ -5965,7 +5909,7 @@
   {
    "num": "40881",
    "nom": "Figurines de Lama de Ravitaillement et Poiscaille",
-   "theme": "BrickHeadz",
+   "theme": "LEGO® Fortnite",
    "url": "https://www.lego.com/fr-fr/product/supply-llama-fishstick-figures-40881",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt8459e751bb285aba/blt038629229e3112eb-40881_Prod.png",
    "prix": 24.99,
@@ -6285,6 +6229,20 @@
    "nouveau": false
   },
   {
+   "num": "75439",
+   "nom": "Le buste de Dark Vador",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/darth-vader-bust-75439",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt2c994d0128e3499c/blt87313c8eca3ce79a-75439_Prod_en-gb.png",
+   "prix": 49.99,
+   "normal": 49.99,
+   "pieces": 349,
+   "age": "18+",
+   "note": 4.9,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": false
+  },
+  {
    "num": "43296",
    "nom": "Stitch et Scrump",
    "theme": "Disney™",
@@ -6310,20 +6268,6 @@
    "age": "7+",
    "note": null,
    "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "75439",
-   "nom": "Le buste de Dark Vador",
-   "theme": "Star Wars™",
-   "url": "https://www.lego.com/fr-fr/product/darth-vader-bust-75439",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt2c994d0128e3499c/blt87313c8eca3ce79a-75439_Prod_en-gb.png",
-   "prix": 49.99,
-   "normal": 49.99,
-   "pieces": 349,
-   "age": "18+",
-   "note": 4.9,
-   "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
   },
   {
@@ -6553,7 +6497,7 @@
   {
    "num": "40856",
    "nom": "Le Mandalorien et Grogu : Alliés et méchants",
-   "theme": "BrickHeadz",
+   "theme": "Star Wars™",
    "url": "https://www.lego.com/fr-fr/product/the-mandalorian-and-grogu-allies-villains-40856",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt058ca53a47183c2a/40856_Prod.png",
    "prix": 39.99,
@@ -6776,7 +6720,7 @@
   {
    "num": "76332",
    "nom": "La Batmobile™ de The Batman™",
-   "theme": "Batman™",
+   "theme": "DC",
    "url": "https://www.lego.com/fr-fr/product/the-batman-batmobile-76332",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltabe47b64c2db06e9/76332_Prod_en-gb.png",
    "prix": 29.99,
@@ -7320,6 +7264,20 @@
    "nouveau": false
   },
   {
+   "num": "10311",
+   "nom": "L’orchidée",
+   "theme": "Botanicals",
+   "url": "https://www.lego.com/fr-fr/product/orchid-10311",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt08ea230311e717b8/10311.png",
+   "prix": 49.99,
+   "normal": 49.99,
+   "pieces": 608,
+   "age": "18+",
+   "note": 4.8,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "42676",
    "nom": "Une fabuleuse journée au parc aquatique",
    "theme": "Friends",
@@ -7364,7 +7322,7 @@
   {
    "num": "76349",
    "nom": "La poursuite en prison mobile de Spider-Man",
-   "theme": "Marvel",
+   "theme": "Spider-Man",
    "url": "https://www.lego.com/fr-fr/product/spider-man-prison-transport-chase-76349",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt0c0c370d2cfde17f/76349_Prod.png",
    "prix": 49.99,
@@ -7376,23 +7334,9 @@
    "nouveau": false
   },
   {
-   "num": "10311",
-   "nom": "L’orchidée",
-   "theme": "Botanicals",
-   "url": "https://www.lego.com/fr-fr/product/orchid-10311",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt08ea230311e717b8/10311.png",
-   "prix": 49.99,
-   "normal": 49.99,
-   "pieces": 608,
-   "age": "18+",
-   "note": 4.8,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "43287",
    "nom": "Le pique-nique d’Olaf et Bruni",
-   "theme": "La Reine des neiges",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/olaf-and-brunis-picnic-fun-43287",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt9bcf160a34a7c824/43287_Prod_en-gb.png",
    "prix": 49.99,
@@ -8148,7 +8092,7 @@
   {
    "num": "10462",
    "nom": "Boîte créative La Reine des neiges avec Elsa et Olaf",
-   "theme": "DUPLO®",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/frozen-creative-box-with-elsa-and-olaf-10462",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltf03ea3cd1c79de7d/blteed6450f808f83fc-10462_Prod_en-gb.png",
    "prix": 19.99,
@@ -8302,7 +8246,7 @@
   {
    "num": "40884",
    "nom": "Figurines de Nomade et Corbeau",
-   "theme": "BrickHeadz",
+   "theme": "LEGO® Fortnite",
    "url": "https://www.lego.com/fr-fr/product/drift-raven-figures-40884",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltf24c61f6090b6b16/40884_Prod_en-gb.png",
    "prix": 24.99,
@@ -9141,7 +9085,7 @@
   {
    "num": "10463",
    "nom": "Spidey-Rex contre le Bouffon Vert",
-   "theme": "Marvel",
+   "theme": "DUPLO®",
    "url": "https://www.lego.com/fr-fr/product/dinosaur-spidey-rex-vs-green-goblin-10463",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt763e88fc87fa0f63/10463_Prod.png",
    "prix": 19.99,
@@ -9407,7 +9351,7 @@
   {
    "num": "10941",
    "nom": "Le train d'anniversaire de Mickey et Minnie",
-   "theme": "DUPLO®",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/mickey-minnie-birthday-train-10941",
    "img": "https://www.lego.com/cdn/cs/set/assets/blta1999c7058f17ae7/10941_alt2.png",
    "prix": 34.99,
@@ -9421,7 +9365,7 @@
   {
    "num": "40923",
    "nom": "Figurines de Shrek, l’Âne et Ti Biscuit",
-   "theme": "BrickHeadz",
+   "theme": null,
    "url": "https://www.lego.com/fr-fr/product/shrek-donkey-gingy-figures-40923",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltc3de0ae22c3540b8/blt87d25ccaaa64a84a-40923_Prod_en-gb.png",
    "prix": 24.99,
@@ -9461,20 +9405,6 @@
    "nouveau": false
   },
   {
-   "num": "75480",
-   "nom": "Duel sur Bespin™",
-   "theme": "Star Wars™",
-   "url": "https://www.lego.com/fr-fr/product/duel-on-bespin-75480",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltfe25877306715945/blt0def2263a5701053-75480_Prod.png",
-   "prix": 79.99,
-   "normal": 79.99,
-   "pieces": 718,
-   "age": "9+",
-   "note": null,
-   "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": true
-  },
-  {
    "num": "75640",
    "nom": "Le restaurant flottant Baratie",
    "theme": "One Piece",
@@ -9487,6 +9417,20 @@
    "note": 4.6,
    "dispo": "E_AVAILABLE",
    "nouveau": false
+  },
+  {
+   "num": "75480",
+   "nom": "Duel sur Bespin™",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/duel-on-bespin-75480",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltfe25877306715945/blt0def2263a5701053-75480_Prod.png",
+   "prix": 79.99,
+   "normal": 79.99,
+   "pieces": 718,
+   "age": "9+",
+   "note": null,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": true
   },
   {
    "num": "60238",
@@ -9545,20 +9489,6 @@
    "nouveau": true
   },
   {
-   "num": "43019",
-   "nom": "Le ballon de foot",
-   "theme": "LEGO® Editions",
-   "url": "https://www.lego.com/fr-fr/product/soccer-ball-43019",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt04084759a9389541/bltec1b6ad847503d45-43019_Prod_en-gb.png",
-   "prix": 119.99,
-   "normal": 119.99,
-   "pieces": 1498,
-   "age": "10+",
-   "note": 4.5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "77267",
    "nom": "La voiture de course Ferrari SF-26 F1®",
    "theme": "Speed Champions",
@@ -9615,6 +9545,20 @@
    "nouveau": false
   },
   {
+   "num": "43019",
+   "nom": "Le ballon de foot",
+   "theme": "LEGO® Editions",
+   "url": "https://www.lego.com/fr-fr/product/soccer-ball-43019",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt04084759a9389541/bltec1b6ad847503d45-43019_Prod_en-gb.png",
+   "prix": 119.99,
+   "normal": 119.99,
+   "pieces": 1498,
+   "age": "10+",
+   "note": 4.5,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "77274",
    "nom": "La voiture de course BWT Alpine A526 F1®",
    "theme": "Speed Champions",
@@ -9643,20 +9587,6 @@
    "nouveau": true
   },
   {
-   "num": "77277",
-   "nom": "La voiture de course Cadillac MAC-26 F1®",
-   "theme": "Speed Champions",
-   "url": "https://www.lego.com/fr-fr/product/cadillac-mac-26-f1-race-car-77277",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt7d07c3f526811ec6/bltc81f4a50472c18ab-77277_Prod_en-gb.png",
-   "prix": 29.99,
-   "normal": 29.99,
-   "pieces": 212,
-   "age": "10+",
-   "note": null,
-   "dispo": "A_PRE_ORDER_FOR_DATE",
-   "nouveau": true
-  },
-  {
    "num": "11394",
    "nom": "Le chiot Bouledogue français",
    "theme": "LEGO® Icons",
@@ -9668,6 +9598,20 @@
    "age": "18+",
    "note": null,
    "dispo": "E_AVAILABLE",
+   "nouveau": true
+  },
+  {
+   "num": "77277",
+   "nom": "La voiture de course Cadillac MAC-26 F1®",
+   "theme": "Speed Champions",
+   "url": "https://www.lego.com/fr-fr/product/cadillac-mac-26-f1-race-car-77277",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt7d07c3f526811ec6/bltc81f4a50472c18ab-77277_Prod_en-gb.png",
+   "prix": 29.99,
+   "normal": 29.99,
+   "pieces": 212,
+   "age": "10+",
+   "note": null,
+   "dispo": "A_PRE_ORDER_FOR_DATE",
    "nouveau": true
   },
   {
@@ -9685,20 +9629,6 @@
    "nouveau": true
   },
   {
-   "num": "31212",
-   "nom": "La Voie lactée",
-   "theme": "Art",
-   "url": "https://www.lego.com/fr-fr/product/the-milky-way-galaxy-31212",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltbbddf9140f849bb9/31212.png",
-   "prix": 199.99,
-   "normal": 199.99,
-   "pieces": 3091,
-   "age": "18+",
-   "note": 4.7,
-   "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": false
-  },
-  {
    "num": "10281",
    "nom": "Bonsaï",
    "theme": "Botanicals",
@@ -9709,6 +9639,20 @@
    "pieces": 878,
    "age": "18+",
    "note": 4.4,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": false
+  },
+  {
+   "num": "31212",
+   "nom": "La Voie lactée",
+   "theme": "Art",
+   "url": "https://www.lego.com/fr-fr/product/the-milky-way-galaxy-31212",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltbbddf9140f849bb9/31212.png",
+   "prix": 199.99,
+   "normal": 199.99,
+   "pieces": 3091,
+   "age": "18+",
+   "note": 4.7,
    "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
   },
@@ -9853,6 +9797,34 @@
    "nouveau": true
   },
   {
+   "num": "72056",
+   "nom": "Luigi contre Bowser Jr.",
+   "theme": "LEGO® Super Mario™",
+   "url": "https://www.lego.com/fr-fr/product/mario-kart-luigi-bowser-jrs-race-72056",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt6009fd3beca49464/72056_Prod.png",
+   "prix": 29.99,
+   "normal": 29.99,
+   "pieces": 104,
+   "age": "4+",
+   "note": null,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": true
+  },
+  {
+   "num": "72060",
+   "nom": "Mario de feu au château de Bowser",
+   "theme": "LEGO® Super Mario™",
+   "url": "https://www.lego.com/fr-fr/product/fire-mario-bowsers-castle-72060",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt7f1dff380bb78179/72060_Prod.png",
+   "prix": 99.99,
+   "normal": 99.99,
+   "pieces": 850,
+   "age": "8+",
+   "note": 5,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": true
+  },
+  {
    "num": "40867",
    "nom": "Les lettres LOVE",
    "theme": "Autre",
@@ -9865,6 +9837,20 @@
    "note": 4.7,
    "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
+  },
+  {
+   "num": "60535",
+   "nom": "Commissariat de police modulaire",
+   "theme": "City",
+   "url": "https://www.lego.com/fr-fr/product/modular-police-station-with-police-car-60535",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltcf2140afb69ae290/blt3440c0d7697ec49e-60535_Prod_en-gb.png",
+   "prix": 99.99,
+   "normal": 99.99,
+   "pieces": 1124,
+   "age": "7+",
+   "note": null,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": true
   },
   {
    "num": "77259",
@@ -10036,7 +10022,7 @@
   {
    "num": "76346",
    "nom": "Spider-Man, la figurine de héros",
-   "theme": "Marvel",
+   "theme": "Spider-Man",
    "url": "https://www.lego.com/fr-fr/product/spider-man-hero-figure-76346",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt585a9a54e5181812/76346_Prod.png",
    "prix": 99.99,
@@ -10120,7 +10106,7 @@
   {
    "num": "10295",
    "nom": "Porsche 911",
-   "theme": "LEGO® Icons",
+   "theme": "Creator Expert",
    "url": "https://www.lego.com/fr-fr/product/porsche-911-10295",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt2145af639db324fc/10295_prod.png",
    "prix": 169.99,
@@ -10216,20 +10202,6 @@
    "nouveau": false
   },
   {
-   "num": "77244",
-   "nom": "Voiture F1® Mercedes-AMG W15",
-   "theme": "Speed Champions",
-   "url": "https://www.lego.com/fr-fr/product/mercedes-amg-f1-w15-race-car-77244",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt495e05f3e8b60dbf/77244_Prod_en-gb.png",
-   "prix": 26.99,
-   "normal": 26.99,
-   "pieces": 267,
-   "age": "10+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
    "num": "31174",
    "nom": "Le téléphone rétro",
    "theme": "Creator 3-en-1",
@@ -10260,7 +10232,7 @@
   {
    "num": "43281",
    "nom": "Le château de glace et la piste enneigée d’Elsa",
-   "theme": "La Reine des neiges",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/elsas-ice-castle-snow-ride-adventure-43281",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt3c56a41db2717b7b/43281_Prod_en-gb.png",
    "prix": 49.99,
@@ -10498,7 +10470,7 @@
   {
    "num": "10465",
    "nom": "La maison de Mickey Mouse avec Minnie et Pluto",
-   "theme": "DUPLO®",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/mickey-mouse-clubhouse-with-minnie-pluto-10465",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltae6d8e889c05d8e2/10465_Prod.png",
    "prix": 49.99,
@@ -10722,7 +10694,7 @@
   {
    "num": "71055",
    "nom": "Voitures F1® à collectionner Série 2",
-   "theme": "Technic",
+   "theme": "Minifigures",
    "url": "https://www.lego.com/fr-fr/product/f1-collectible-race-cars-series-2-71055",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt95370c4c4038b4d0/blt2d759c3caa2f948f-71055_Prod_en-gb.png",
    "prix": 3.99,
@@ -10792,7 +10764,7 @@
   {
    "num": "43315",
    "nom": "L’aventure d’Elsa et Nokk",
-   "theme": "Disney™",
+   "theme": "La Reine des neiges",
    "url": "https://www.lego.com/fr-fr/product/elsa-and-the-nokks-adventure-43315",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltb8afc7e14f70363c/blt33cfa98e5c952206-43315_Prod_en-gb.png",
    "prix": 19.99,
@@ -10944,20 +10916,6 @@
    "nouveau": false
   },
   {
-   "num": "31387",
-   "nom": "Bateau pirate mythique",
-   "theme": "Creator 3-en-1",
-   "url": "https://www.lego.com/fr-fr/product/iconic-pirate-ship-31387",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt1223855066b9b380/blte1f97ee73c17994d-31387_Prod_en-gb.png",
-   "prix": 99.99,
-   "normal": 99.99,
-   "pieces": 1074,
-   "age": "9+",
-   "note": 5,
-   "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": false
-  },
-  {
    "num": "40825",
    "nom": "La couronne d’Halloween",
    "theme": "Autre",
@@ -10969,6 +10927,20 @@
    "age": "12+",
    "note": 5,
    "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "31387",
+   "nom": "Bateau pirate mythique",
+   "theme": "Creator 3-en-1",
+   "url": "https://www.lego.com/fr-fr/product/iconic-pirate-ship-31387",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt1223855066b9b380/blte1f97ee73c17994d-31387_Prod_en-gb.png",
+   "prix": 99.99,
+   "normal": 99.99,
+   "pieces": 1074,
+   "age": "9+",
+   "note": 5,
+   "dispo": "F_BACKORDER_FOR_DATE",
    "nouveau": false
   },
   {
@@ -11142,7 +11114,7 @@
   {
    "num": "72157",
    "nom": "SMART Play™ : Salamèche et Racaillou, le combat dans la grotte",
-   "theme": "LEGO SMART Play",
+   "theme": "LEGO Pokémon™ SMART Play",
    "url": "https://www.lego.com/fr-fr/product/smart-play-charmander-and-geodudes-cavern-clash-72157",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt1e5ba8f50cc873e5/bltb5848c675ddcd808-72157_Prod_en-gb.png",
    "prix": 19.99,
@@ -11338,7 +11310,7 @@
   {
    "num": "72155",
    "nom": "SMART Play™ : Bulbizarre et Keunotor, délice de baies",
-   "theme": null,
+   "theme": "LEGO Pokémon™ SMART Play",
    "url": "https://www.lego.com/fr-fr/product/smart-play-berry-bash-with-bulbasaur-and-bidoof-72155",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltc764467e54637caa/blt7aa673eb39f54c59-72155_Prod_en-gb.png",
    "prix": 19.99,
@@ -11366,7 +11338,7 @@
   {
    "num": "72156",
    "nom": "SMART Play™ : L’aventure de Carapuce avec le buggy du Dresseur",
-   "theme": "LEGO Pokémon™ SMART Play",
+   "theme": null,
    "url": "https://www.lego.com/fr-fr/product/smart-play-trainers-buggy-adventure-with-squirtle-72156",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt80ebb034afb5a661/blt99fc181f1298c1d6-72156_Prod_en-gb.png",
    "prix": 29.99,
@@ -11408,7 +11380,7 @@
   {
    "num": "40723",
    "nom": "Découvrir le braille – Alphabet italien",
-   "theme": null,
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/play-with-braille-italian-alphabet-40723",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt4dfe4815261c25f7/40723_Box1_v29.png",
    "prix": 89.99,
@@ -11422,7 +11394,7 @@
   {
    "num": "40656",
    "nom": "Découvrir le braille – Alphabet anglais",
-   "theme": null,
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/play-with-braille-english-alphabet-40656",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltc294bab7105e338c/40656_Box1_v39.png",
    "prix": 89.99,
@@ -11478,7 +11450,7 @@
   {
    "num": "72159",
    "nom": "SMART Play™ : Le concert de Rondoudou",
-   "theme": null,
+   "theme": "LEGO Pokémon™ SMART Play",
    "url": "https://www.lego.com/fr-fr/product/smart-play-jigglypuff-concert-72159",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltadd58c3b948091ff/bltf7cb4b05a8abc42f-72159_Prod_en-gb.png",
    "prix": 14.99,
@@ -11492,7 +11464,7 @@
   {
    "num": "72167",
    "nom": "SMART Play™ : Le combat ultime entre Dracaufeu et Voltali",
-   "theme": null,
+   "theme": "LEGO SMART Play",
    "url": "https://www.lego.com/fr-fr/product/smart-play-charizard-vs-jolteon-ultimate-battle-72167",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt25fee4c206bffbb0/blt85cf136cf937bd03-72167_Prod_en-gb.png",
    "prix": 119.99,
@@ -11520,7 +11492,7 @@
   {
    "num": "75426",
    "nom": "SMART Play™ : Faucon Millenium",
-   "theme": "LEGO SMART Play",
+   "theme": "Star Wars™",
    "url": "https://www.lego.com/fr-fr/product/smart-play-millennium-falcon-75426",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt3b90cd5ea56de0bd/bltcc4641b19ca76da2-75426_Prod_en-gb.png",
    "prix": 99.99,
@@ -11548,7 +11520,7 @@
   {
    "num": "72161",
    "nom": "SMART Play™ : Recherche de Mew fabuleux en drone",
-   "theme": null,
+   "theme": "LEGO Pokémon™ SMART Play",
    "url": "https://www.lego.com/fr-fr/product/smart-play-drone-search-for-mythical-mew-72161",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltea2fbdfecca1b68a/blt92a71e51eb07c24d-72161_Prod_en-gb.png",
    "prix": 49.99,
@@ -11590,7 +11562,7 @@
   {
    "num": "75427",
    "nom": "SMART Play™ : duel dans la salle du trône et chasseur A-Wing™",
-   "theme": "LEGO SMART Play",
+   "theme": "Star Wars™",
    "url": "https://www.lego.com/fr-fr/product/smart-play-throne-room-duel-a-wing-75427",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltf279b650862f34ce/75427_Prod.png",
    "prix": 159.99,
@@ -11632,7 +11604,7 @@
   {
    "num": "75425",
    "nom": "SMART Play™ : la Cantina™ de Mos Eisley",
-   "theme": "LEGO SMART Play",
+   "theme": "Star Wars™",
    "url": "https://www.lego.com/fr-fr/product/smart-play-mos-eisley-cantina-75425",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt3d82314eafe19feb/bltea18a1c391dfe829-75425_Prod_en-gb.png",
    "prix": 79.99,
@@ -11856,7 +11828,7 @@
   {
    "num": "75422",
    "nom": "SMART Play™ : la hutte de Yoda et l’entraînement Jedi",
-   "theme": "LEGO SMART Play",
+   "theme": "Star Wars™",
    "url": "https://www.lego.com/fr-fr/product/smart-play-yodas-hut-and-jedi-training-75422",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt6c7d8ddda1eacc3d/blt61da93bd304bba10-75422_Prod.png",
    "prix": 69.99,
@@ -11870,7 +11842,7 @@
   {
    "num": "10464",
    "nom": "Le quartier général de l'équipe Spidey",
-   "theme": "DUPLO®",
+   "theme": "Marvel",
    "url": "https://www.lego.com/fr-fr/product/team-spidey-webquarters-10464",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt30bd786747465e69/blt24dd7c37b60921a8-10464_Prod_en-gb.png",
    "prix": 49.99,
@@ -12052,7 +12024,7 @@
   {
    "num": "40879",
    "nom": "Figurines de Onze, Max, Démogorgon et Holly",
-   "theme": "Stranger Things",
+   "theme": "BrickHeadz",
    "url": "https://www.lego.com/fr-fr/product/eleven-max-demogorgon-and-holly-figures-40879",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt74303d5727e548ae/40879_Prod_en-gb.png",
    "prix": 39.99,
@@ -12192,7 +12164,7 @@
   {
    "num": "72158",
    "nom": "SMART Play™ : Combat entre Poussacha, Chochodile et Coiffeton",
-   "theme": "LEGO Pokémon™ SMART Play",
+   "theme": "LEGO SMART Play",
    "url": "https://www.lego.com/fr-fr/product/smart-play-sprigatito-fuecoco-and-quaxly-battle-72158",
    "img": "https://www.lego.com/cdn/cs/set/assets/blteef529284c4bab7e/bltd51fcab97b893453-72158_Prod_en-gb.png",
    "prix": 34.99,
@@ -12386,116 +12358,85 @@
    "nouveau": false
   },
   {
-   "num": "40179",
-   "nom": "Le créateur de mosaïque",
+   "num": "5006955",
+   "nom": "Grande boîte de rangement – Tête comique",
    "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/mosaic-maker-40179",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt8a83c30181e4401c/40179_Box1_v46.png",
-   "prix": 79.99,
-   "normal": 79.99,
-   "pieces": 4702,
-   "age": "10+",
-   "note": 4.2,
+   "url": "https://www.lego.com/fr-fr/product/storage-head-large-silly-5006955",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt63c7f7be0a7373c2/5006955.png",
+   "prix": 34.99,
+   "normal": 34.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
    "dispo": "H_OUT_OF_STOCK",
    "nouveau": false
   },
   {
-   "num": "42208",
-   "nom": "Aston Martin Valkyrie",
-   "theme": "Technic",
-   "url": "https://www.lego.com/fr-fr/product/aston-martin-valkyrie-42208",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt8c07857b5c44c9f4/42208_Prod.png",
-   "prix": 59.99,
-   "normal": 59.99,
-   "pieces": 707,
+   "num": "5009521",
+   "nom": "Puzzle de 1 000 pièces Jardin miniature",
+   "theme": "Botanicals",
+   "url": "https://www.lego.com/fr-fr/product/tiny-garden-1000-piece-puzzle-5009521",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt01b8c4ccdcca1a14/5009521_(1).jpg",
+   "prix": 19.99,
+   "normal": 19.99,
+   "pieces": null,
    "age": "9+",
-   "note": 4.9,
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
+   "num": "5009864",
+   "nom": "Grande boîte de rangement Tête de zombie",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/zombie-storage-head-large-5009864",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt0309825be1bd05ef/5009864_Prod_1.png",
+   "prix": 34.99,
+   "normal": 34.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
   {
-   "num": "5006129",
-   "nom": "Brique rouge de rangement à tiroir 4 tenons",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/storage-brick-drawer-4-red-5006129",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt42e355f1eaad2c68/5005402.jpg",
-   "prix": 39.99,
-   "normal": 39.99,
+   "num": "5010098",
+   "nom": "Gourde isotherme – Fleurs sauvages",
+   "url": "https://www.lego.com/fr-fr/product/thermo-bottle-wildflowers-5010098",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt76f39bc916d50c10/40480803_LEGO_Thermo_Bottle_Wild_Flowers.jpg",
+   "prix": 27.99,
+   "normal": 27.99,
    "pieces": null,
    "age": "5+",
-   "note": 2,
-   "dispo": "F_BACKORDER_FOR_DATE",
-   "nouveau": false
-  },
-  {
-   "num": "5009524",
-   "nom": "Étiquette de sac Rose",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/rose-bag-tag-5009524",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt43aee8cb93009cdf/5009524_Prod.png",
-   "prix": 9.99,
-   "normal": 9.99,
-   "pieces": null,
-   "age": "6+",
    "note": null,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
   {
-   "num": "60457",
-   "nom": "Le garage de personnalisation des voitures de police",
-   "theme": "City",
-   "url": "https://www.lego.com/fr-fr/product/custom-police-car-garage-60457",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltf486839f856e3456/60457_Prod_en-gb.png",
+   "num": "5011202",
+   "nom": "Herschel Anchor™ Housse 14 pouces - Monogramme noir",
+   "url": "https://www.lego.com/fr-fr/product/herschel-anchor-14-sleeve-monogram-black-5011202",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltc7cfe9d82d104423/30189-07252-OS_01.jpg",
    "prix": 49.99,
    "normal": 49.99,
-   "pieces": 489,
-   "age": "6+",
-   "note": 5,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "854312",
-   "nom": "Porte-clés R2-D2™",
-   "theme": "Star Wars™",
-   "url": "https://www.lego.com/fr-fr/product/r2-d2-key-chain-854312",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt809d732d7dc16547/854312_Prod_1.png",
-   "prix": 5.99,
-   "normal": 5.99,
    "pieces": null,
-   "age": "6+",
+   "age": "",
    "note": null,
    "dispo": "E_AVAILABLE",
-   "nouveau": false
+   "nouveau": true
   },
   {
-   "num": "854319",
-   "nom": "Porte-clés Stitch",
-   "theme": "Disney™",
-   "url": "https://www.lego.com/fr-fr/product/stitch-key-chain-854319",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt27b1ad9ba965660d/blt56fd6574d39f94a3-854319_PROD_en-gb.png",
-   "prix": 5.99,
-   "normal": 5.99,
+   "num": "5011193",
+   "nom": "Herschel Heritage™ Sac à dos - Monogramme noir",
+   "url": "https://www.lego.com/fr-fr/product/herschel-heritage-backpack-monogram-black-5011193",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt79971d740a980efb/11701-07252-OS_01.jpg",
+   "prix": 89.99,
+   "normal": 89.99,
    "pieces": null,
-   "age": "6+",
+   "age": "",
    "note": null,
    "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "5010366",
-   "nom": "Calendrier 2027 Une minifigurine par jour",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/minifigure-a-day-2027-daily-calendar-5010366",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltf2f739eed7b014c6/9781797240329.jpg",
-   "prix": 18.99,
-   "normal": 18.99,
-   "pieces": null,
-   "age": "3+",
-   "note": 1,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
+   "nouveau": true
   },
   {
    "num": "10353",
@@ -12556,7 +12497,7 @@
   {
    "num": "10459",
    "nom": "La maison de famille de Bluey et le jeu de mémoire",
-   "theme": "DUPLO®",
+   "theme": "Bluey",
    "url": "https://www.lego.com/fr-fr/product/blueys-family-house-with-memory-game-10459",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltca35daee82228bdd/10459_Prod.png",
    "prix": 69.99,
@@ -12570,7 +12511,7 @@
   {
    "num": "10461",
    "nom": "Le jardin de Papy Pig et la serre",
-   "theme": "DUPLO®",
+   "theme": "LEGO® DUPLO® Peppa Pig",
    "url": "https://www.lego.com/fr-fr/product/grandpa-pigs-garden-and-greenhouse-10461",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltbd833aef1b475eb2/10461_Prod_en-gb.png",
    "prix": 79.99,
@@ -12680,6 +12621,20 @@
    "nouveau": false
   },
   {
+   "num": "40179",
+   "nom": "Le créateur de mosaïque",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/mosaic-maker-40179",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt8a83c30181e4401c/40179_Box1_v46.png",
+   "prix": 79.99,
+   "normal": 79.99,
+   "pieces": 4702,
+   "age": "10+",
+   "note": 4.2,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
    "num": "40468",
    "nom": "Le taxi jaune",
    "theme": "Autre",
@@ -12736,6 +12691,20 @@
    "nouveau": true
   },
   {
+   "num": "40791",
+   "nom": "Figurines de la Coupe de Feu",
+   "theme": "BrickHeadz",
+   "url": "https://www.lego.com/fr-fr/product/the-goblet-of-fire-figures-40791",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt2b5650f5fa1f9752/40791_Prod_en-gb.png",
+   "prix": 49.99,
+   "normal": 49.99,
+   "pieces": 671,
+   "age": "10+",
+   "note": 4,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "40795",
    "nom": "Luke Skywalker™ (pilote rebelle)",
    "theme": "BrickHeadz",
@@ -12752,7 +12721,7 @@
   {
    "num": "40797",
    "nom": "Bourriquet",
-   "theme": "BrickHeadz",
+   "theme": "Disney™",
    "url": "https://www.lego.com/fr-fr/product/eeyore-40797",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt354fd006181ef0db/40797_Prod_en-gb.png",
    "prix": 12.99,
@@ -12856,6 +12825,20 @@
    "prix": 59.99,
    "normal": 59.99,
    "pieces": 732,
+   "age": "9+",
+   "note": 4.9,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "42208",
+   "nom": "Aston Martin Valkyrie",
+   "theme": "Technic",
+   "url": "https://www.lego.com/fr-fr/product/aston-martin-valkyrie-42208",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt8c07857b5c44c9f4/42208_Prod.png",
+   "prix": 59.99,
+   "normal": 59.99,
+   "pieces": 707,
    "age": "9+",
    "note": 4.9,
    "dispo": "E_AVAILABLE",
@@ -13046,7 +13029,7 @@
   {
    "num": "5005634",
    "nom": "Boîte de rangement en forme de tête LEGO® (version squelette) – Grande",
-   "theme": "Minifigures",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/lego-skeleton-storage-head-large-5005634",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt6a0dca1b9b7991c2/5005634_Prod.jpg",
    "prix": 34.99,
@@ -13227,7 +13210,7 @@
   {
    "num": "5005886",
    "nom": "Tête de rangement citrouille LEGO® – Grande",
-   "theme": "Minifigures",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/lego-pumpkin-storage-head-large-5005886",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltadd893e7f590f019/5005886.png",
    "prix": 34.99,
@@ -13265,6 +13248,90 @@
    "note": null,
    "dispo": "E_AVAILABLE",
    "nouveau": false
+  },
+  {
+   "num": "5006129",
+   "nom": "Brique rouge de rangement à tiroir 4 tenons",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/storage-brick-drawer-4-red-5006129",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt42e355f1eaad2c68/5005402.jpg",
+   "prix": 39.99,
+   "normal": 39.99,
+   "pieces": null,
+   "age": "5+",
+   "note": 2,
+   "dispo": "F_BACKORDER_FOR_DATE",
+   "nouveau": false
+  },
+  {
+   "num": "5006130",
+   "nom": "Brique bleue de rangement à tiroir 4 tenons",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/storage-brick-drawer-4-blue-5006130",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt49272a8404756b6f/5005403.jpg",
+   "prix": 39.99,
+   "normal": 39.99,
+   "pieces": null,
+   "age": "5+",
+   "note": null,
+   "dispo": "K_SOLD_OUT",
+   "nouveau": false
+  },
+  {
+   "num": "5006133",
+   "nom": "Brique 8 tenons avec tiroirs – jaune",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/8-stud-brick-drawer-yellow-5006133",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt6d057daa33436fe3/5005400.jpg",
+   "prix": 59.99,
+   "normal": 59.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "K_SOLD_OUT",
+   "nouveau": false
+  },
+  {
+   "num": "5006134",
+   "nom": "Brique 8 tenons avec tiroirs – mauve",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/8-stud-brick-drawer-light-purple-5006134",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt440655a0cae8fe2d/5005719.jpg",
+   "prix": 54.99,
+   "normal": 54.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
+   "num": "5006140",
+   "nom": "Brique 4 tenons avec tiroir – rouge",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/4-stud-desk-drawer-red-5006140",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt7b007102a97de7aa/5006140.png",
+   "prix": 19.99,
+   "normal": 19.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": true
+  },
+  {
+   "num": "5006141",
+   "nom": "Brique 4 tenons avec tiroir – bleu",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/4-stud-desk-drawer-blue-5006141",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt7ed0f7027fcb919d/5006141.png",
+   "prix": 19.99,
+   "normal": 19.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": true
   },
   {
    "num": "5006142",
@@ -13381,7 +13448,7 @@
   {
    "num": "5006161",
    "nom": "Petite boîte de rangement – Tête comique",
-   "theme": "Autre",
+   "theme": "Minifigures",
    "url": "https://www.lego.com/fr-fr/product/storage-head-small-silly-5006161",
    "img": "https://www.lego.com/cdn/cs/set/assets/blta2d94d7dfc4c6cb4/5006161.png",
    "prix": 19.99,
@@ -13549,7 +13616,7 @@
   {
    "num": "5006258",
    "nom": "Mini boîte de rangement en forme de tête de garçon – Jaune vif",
-   "theme": "Minifigures",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/mini-storage-head-boy-bright-yellow-5006258",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt8d2ec595f456f2e6/5006258.png",
    "prix": 14.99,
@@ -13563,7 +13630,7 @@
   {
    "num": "5006259",
    "nom": "Rangement en forme de tête LEGO® – Mini (fille)",
-   "theme": "Autre",
+   "theme": "Minifigures",
    "url": "https://www.lego.com/fr-fr/product/lego-storage-head-mini-girl-5006259",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt12996a266eecd7e0/5006259.png",
    "prix": 14.99,
@@ -13687,9 +13754,23 @@
    "nouveau": false
   },
   {
+   "num": "5006585",
+   "nom": "Porte-clés lumineux Stormtrooper™ avec pull de Noël",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/stormtrooper-holiday-sweater-key-light-5006585",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt3a333524cfd91240/5006585_Prod.jpg",
+   "prix": 15.99,
+   "normal": 15.99,
+   "pieces": null,
+   "age": "6+",
+   "note": null,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "5006590",
    "nom": "Petite boîte de rangement – Tête de citrouille",
-   "theme": "Minifigures",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/storage-head-small-pumpkin-5006590",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt682ac1562deb527f/5006590.png",
    "prix": 19.99,
@@ -13703,7 +13784,7 @@
   {
    "num": "5006591",
    "nom": "Petite boîte de rangement – Tête de squelette",
-   "theme": "Minifigures",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/storage-head-small-skeleton-5006591",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt2fb3fff4ad6bfa81/5006591.png",
    "prix": 19.99,
@@ -13827,6 +13908,76 @@
    "nouveau": false
   },
   {
+   "num": "5006875",
+   "nom": "Brique 4 tenons avec tiroir – gris",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/4-stud-desk-drawer-gray-5006875",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt39ed5fc09938966a/5006875.png",
+   "prix": 15.99,
+   "normal": 15.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
+   "num": "5006876",
+   "nom": "Brique 8 tenons avec tiroir – noir",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/8-stud-desk-drawer-black-5006876",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt2d7f7dad413c456d/5006876.png",
+   "prix": 29.99,
+   "normal": 29.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
+   "num": "5006877",
+   "nom": "Brique 8 tenons avec tiroir – blanc",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/8-stud-desk-drawer-white-5006877",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltf7b1ae9d1224593b/5006877.png",
+   "prix": 24.99,
+   "normal": 24.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
+   "num": "5006878",
+   "nom": "Brique 8 tenons avec tiroir – gris",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/8-stud-desk-drawer-gray-5006878",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt70d9efb38f2792fb/5006878.png",
+   "prix": 24.99,
+   "normal": 24.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
+   "num": "5006912",
+   "nom": "La brique de rangement 8 tenons – noir",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/8-stud-storage-brick-black-5006912",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blta396b0d88c8eb259/5006912.png",
+   "prix": 44.99,
+   "normal": 44.99,
+   "pieces": null,
+   "age": "4+",
+   "note": null,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
    "num": "5006913",
    "nom": "La brique de rangement 8 tenons – blanc",
    "theme": "Autre",
@@ -13932,20 +14083,6 @@
    "img": "https://www.lego.com/cdn/cs/set/assets/bltd478a6c5ba8827e3/5006933.jpg",
    "prix": 24.99,
    "normal": 24.99,
-   "pieces": null,
-   "age": "4+",
-   "note": null,
-   "dispo": "H_OUT_OF_STOCK",
-   "nouveau": false
-  },
-  {
-   "num": "5006955",
-   "nom": "Grande boîte de rangement – Tête comique",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/storage-head-large-silly-5006955",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt63c7f7be0a7373c2/5006955.png",
-   "prix": 34.99,
-   "normal": 34.99,
    "pieces": null,
    "age": "4+",
    "note": null,
@@ -14388,7 +14525,7 @@
   {
    "num": "5007523",
    "nom": "Minifigurine en bois",
-   "theme": "LEGO® Originals",
+   "theme": "Minifigures",
    "url": "https://www.lego.com/fr-fr/product/wooden-minifigure-5007523",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt7322d794283dcad8/5007523.jpg",
    "prix": 119.99,
@@ -14724,7 +14861,7 @@
   {
    "num": "5007888",
    "nom": "Petite boîte de rangement Tête de squelette – Vert",
-   "theme": "Minifigures",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/small-skeleton-storage-head-green-5007888",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt25cbc5080b822b0b/5007888.png",
    "prix": 19.99,
@@ -14738,7 +14875,7 @@
   {
    "num": "5007889",
    "nom": "Grande boîte de rangement Tête de squelette – Vert",
-   "theme": "Minifigures",
+   "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/large-skeleton-storage-head-green-5007889",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt1876ab6199c75979/5007889.png",
    "prix": 34.99,
@@ -14850,7 +14987,7 @@
   {
    "num": "5008099",
    "nom": "Étiquette de sac Le Joker™",
-   "theme": "DC",
+   "theme": "Batman™",
    "url": "https://www.lego.com/fr-fr/product/the-joker-bag-tag-5008099",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt10a30f0206870a05/5008099.jpg",
    "prix": 9.99,
@@ -15981,25 +16118,25 @@
    "nouveau": false
   },
   {
-   "num": "5009521",
-   "nom": "Puzzle de 1 000 pièces Jardin miniature",
-   "theme": "Botanicals",
-   "url": "https://www.lego.com/fr-fr/product/tiny-garden-1000-piece-puzzle-5009521",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt01b8c4ccdcca1a14/5009521_(1).jpg",
-   "prix": 19.99,
-   "normal": 19.99,
-   "pieces": null,
-   "age": "9+",
-   "note": null,
-   "dispo": "H_OUT_OF_STOCK",
-   "nouveau": false
-  },
-  {
    "num": "5009523",
    "nom": "Étiquette de sac Orchidée",
    "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/orchid-bag-tag-5009523",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltae2cfe29e944d49e/5009523_Prod.png",
+   "prix": 9.99,
+   "normal": 9.99,
+   "pieces": null,
+   "age": "6+",
+   "note": null,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "5009524",
+   "nom": "Étiquette de sac Rose",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/rose-bag-tag-5009524",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt43aee8cb93009cdf/5009524_Prod.png",
    "prix": 9.99,
    "normal": 9.99,
    "pieces": null,
@@ -16142,20 +16279,6 @@
    "img": "https://www.lego.com/cdn/cs/set/assets/blt0b97f2dc36ae984f/5009863_Prod.png",
    "prix": 19.99,
    "normal": 19.99,
-   "pieces": null,
-   "age": "4+",
-   "note": null,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "5009864",
-   "nom": "Grande boîte de rangement Tête de zombie",
-   "theme": "Autre",
-   "url": "https://www.lego.com/fr-fr/product/zombie-storage-head-large-5009864",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt0309825be1bd05ef/5009864_Prod_1.png",
-   "prix": 34.99,
-   "normal": 34.99,
    "pieces": null,
    "age": "4+",
    "note": null,
@@ -16335,19 +16458,6 @@
    "normal": 9.99,
    "pieces": null,
    "age": "7+",
-   "note": null,
-   "dispo": "E_AVAILABLE",
-   "nouveau": false
-  },
-  {
-   "num": "5010098",
-   "nom": "Gourde isotherme – Fleurs sauvages",
-   "url": "https://www.lego.com/fr-fr/product/thermo-bottle-wildflowers-5010098",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt76f39bc916d50c10/40480803_LEGO_Thermo_Bottle_Wild_Flowers.jpg",
-   "prix": 27.99,
-   "normal": 27.99,
-   "pieces": null,
-   "age": "5+",
    "note": null,
    "dispo": "E_AVAILABLE",
    "nouveau": false
@@ -17136,6 +17246,20 @@
    "nouveau": false
   },
   {
+   "num": "60457",
+   "nom": "Le garage de personnalisation des voitures de police",
+   "theme": "City",
+   "url": "https://www.lego.com/fr-fr/product/custom-police-car-garage-60457",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltf486839f856e3456/60457_Prod_en-gb.png",
+   "prix": 49.99,
+   "normal": 49.99,
+   "pieces": 489,
+   "age": "6+",
+   "note": 5,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "60466",
    "nom": "Le bulldozer jaune",
    "theme": "City",
@@ -17304,6 +17428,20 @@
    "nouveau": false
   },
   {
+   "num": "76334",
+   "nom": "Le combat légendaire entre Spider-Man et Sandman",
+   "theme": "Marvel",
+   "url": "https://www.lego.com/fr-fr/product/epic-battle-spider-man-vs-sandman-76334",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt8596d885c652914b/76334_Prod_en-gb.png",
+   "prix": 24.99,
+   "normal": 24.99,
+   "pieces": 201,
+   "age": "9+",
+   "note": 3,
+   "dispo": "H_OUT_OF_STOCK",
+   "nouveau": false
+  },
+  {
    "num": "76437",
    "nom": "Le Terrier – Édition Collector",
    "theme": "Harry Potter™",
@@ -17413,6 +17551,20 @@
    "age": "10+",
    "note": 2.5,
    "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "77244",
+   "nom": "Voiture F1® Mercedes-AMG W15",
+   "theme": "Speed Champions",
+   "url": "https://www.lego.com/fr-fr/product/mercedes-amg-f1-w15-race-car-77244",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt495e05f3e8b60dbf/77244_Prod_en-gb.png",
+   "prix": 26.99,
+   "normal": 26.99,
+   "pieces": 267,
+   "age": "10+",
+   "note": 5,
+   "dispo": "H_OUT_OF_STOCK",
    "nouveau": false
   },
   {
@@ -17656,7 +17808,7 @@
   {
    "num": "854153",
    "nom": "Porte-clés Miles Morales",
-   "theme": "Spider-Man",
+   "theme": "Marvel",
    "url": "https://www.lego.com/fr-fr/product/miles-morales-keyring-854153",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt2505002b1471f6b9/854153.png",
    "prix": 5.99,
@@ -17852,7 +18004,7 @@
   {
    "num": "854290",
    "nom": "Porte-clés Spider-Man",
-   "theme": "Marvel",
+   "theme": "Spider-Man",
    "url": "https://www.lego.com/fr-fr/product/spider-man-key-chain-854290",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltfb0c6bf7efcb0272/854290.png",
    "prix": 5.99,
@@ -18060,6 +18212,20 @@
    "nouveau": false
   },
   {
+   "num": "854312",
+   "nom": "Porte-clés R2-D2™",
+   "theme": "Star Wars™",
+   "url": "https://www.lego.com/fr-fr/product/r2-d2-key-chain-854312",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt809d732d7dc16547/854312_Prod_1.png",
+   "prix": 5.99,
+   "normal": 5.99,
+   "pieces": null,
+   "age": "6+",
+   "note": null,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
    "num": "854313",
    "nom": "Porte-clés C-3PO™",
    "theme": "Star Wars™",
@@ -18093,6 +18259,20 @@
    "theme": "Autre",
    "url": "https://www.lego.com/fr-fr/product/t-rex-suit-guy-key-chain-854317",
    "img": "https://www.lego.com/cdn/cs/set/assets/bltd0450a1d3d8d4fb4/854317_Prod_3.png",
+   "prix": 5.99,
+   "normal": 5.99,
+   "pieces": null,
+   "age": "6+",
+   "note": null,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "854319",
+   "nom": "Porte-clés Stitch",
+   "theme": "Disney™",
+   "url": "https://www.lego.com/fr-fr/product/stitch-key-chain-854319",
+   "img": "https://www.lego.com/cdn/cs/set/assets/blt27b1ad9ba965660d/blt56fd6574d39f94a3-854319_PROD_en-gb.png",
    "prix": 5.99,
    "normal": 5.99,
    "pieces": null,
@@ -18216,7 +18396,7 @@
   {
    "num": "88013",
    "nom": "Grand Moteur Technic",
-   "theme": "Powered UP",
+   "theme": "Technic",
    "url": "https://www.lego.com/fr-fr/product/technic-large-motor-88013",
    "img": "https://www.lego.com/cdn/cs/set/assets/blt5f34c8d5e611bbe8/88013.jpg",
    "prix": 34.99,
@@ -18365,19 +18545,6 @@
    "age": "12+",
    "note": null,
    "dispo": "H_OUT_OF_STOCK",
-   "nouveau": true
-  },
-  {
-   "num": "5011202",
-   "nom": "Herschel Anchor™ Housse 14 pouces - Monogramme noir",
-   "url": "https://www.lego.com/fr-fr/product/herschel-anchor-14-sleeve-monogram-black-5011202",
-   "img": "https://www.lego.com/cdn/cs/set/assets/bltc7cfe9d82d104423/30189-07252-OS_01.jpg",
-   "prix": 49.99,
-   "normal": 49.99,
-   "pieces": null,
-   "age": "",
-   "note": null,
-   "dispo": "E_AVAILABLE",
    "nouveau": true
   },
   {
@@ -18564,19 +18731,6 @@
    "nouveau": true
   },
   {
-   "num": "5011193",
-   "nom": "Herschel Heritage™ Sac à dos - Monogramme noir",
-   "url": "https://www.lego.com/fr-fr/product/herschel-heritage-backpack-monogram-black-5011193",
-   "img": "https://www.lego.com/cdn/cs/set/assets/blt79971d740a980efb/11701-07252-OS_01.jpg",
-   "prix": 89.99,
-   "normal": 89.99,
-   "pieces": null,
-   "age": "",
-   "note": null,
-   "dispo": "E_AVAILABLE",
-   "nouveau": true
-  },
-  {
    "num": "5011198",
    "nom": "Herschel Novel™ Sac polochon – Monogramme noir",
    "url": "https://www.lego.com/fr-fr/product/herschel-novel-duffle-monogram-black-5011198",
@@ -18613,6 +18767,20 @@
    "pieces": null,
    "age": "3+",
    "note": null,
+   "dispo": "E_AVAILABLE",
+   "nouveau": false
+  },
+  {
+   "num": "5010366",
+   "nom": "Calendrier 2027 Une minifigurine par jour",
+   "theme": "Autre",
+   "url": "https://www.lego.com/fr-fr/product/minifigure-a-day-2027-daily-calendar-5010366",
+   "img": "https://www.lego.com/cdn/cs/set/assets/bltf2f739eed7b014c6/9781797240329.jpg",
+   "prix": 18.99,
+   "normal": 18.99,
+   "pieces": null,
+   "age": "3+",
+   "note": 1,
    "dispo": "E_AVAILABLE",
    "nouveau": false
   },
