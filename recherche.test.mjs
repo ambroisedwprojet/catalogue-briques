@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { casier, listesPab, chercher, comprendre, difficulte, prixMin, remise, similaires, univers } from './recherche.mjs';
+import { baisse, casier, ecartSuspect, fusionner, gainPieces, listesPab, chercher, comprendre, difficulte, prixMin, remise, similaires, univers } from './recherche.mjs';
 const S = (b, ref, n, prix, p, plus = {}) => ({ b, ref, n, t: '', c: univers(n), p, o: prix.map((x, i) => ['b' + i, x, '', 1, plus.normal]), ...plus });
 const sets = [S('LEGO', '75313', 'AT-AT Star Wars', [850, 700], 6785, { r: 4.8, g: '18+', normal: 850 }), S('LEGO', '42143', 'Ferrari Daytona', [400], 3778, { r: 4.5, g: '18+' }), S('CaDA', 'C61505W', 'Voiture de course', [40], 900, { g: '8+' }), S('Mould King', '13166', 'Star Wars alternative', [], 6000)];
 const M = ['LEGO', 'CaDA', 'Mould King'];
@@ -19,3 +19,9 @@ test('liste Pick a Brick : 200 sortes par fichier, pièces sans référence éca
   assert.equal(l.length, 2); assert.equal(l[0].split('\r\n').length, 201); assert.equal(l[0].split('\r\n')[1], '300121,999'); assert.equal(l[1], 'elementId,quantity\r\n200,2');
   assert.ok(casier('75313') >= 0 && casier('75313') < 512);
 });
+test('écart suspect : 40 % sous la deuxième offre', () => { assert.ok(ecartSuspect(S('COBI', '1', 'a', [50, 90], 9))); assert.ok(!ecartSuspect(S('COBI', '1', 'a', [60, 90], 9))); assert.ok(!ecartSuspect(S('COBI', '1', 'a', [50, 0], 9))); });
+test('pièces moins chères que le set', () => { const l = [S('LEGO', '1', 'a', [100], 9, { k: 80 }), S('LEGO', '2', 'b', [100], 9, { k: 120 }), S('LEGO', '3', 'c', [], 9, { k: 80 }), S('LEGO', '4', 'd', [], 9, { k: 80, vu: 300 })]; assert.deepEqual(chercher(l, { rentable: true }).map(s => s.ref), ['1', '4']); assert.equal(gainPieces(l[2]), -Infinity); });
+test('sans photo en fin de liste, sauf numéro demandé', () => { const l = [S('LEGO', '11', 'a', [9, 9], 9), S('LEGO', '110', 'b', [9], 9, { i: 'x' })]; assert.equal(chercher(l)[0].ref, '110'); assert.equal(chercher(l, { q: '11' })[0].ref, '11'); assert.equal(chercher(l, { photo: true }).length, 1); });
+test('notice PDF', () => assert.equal(chercher([S('LEGO', '1', 'a', [9], 9, { pdf: ['x'] }), S('LEGO', '2', 'b', [9], 9)], { pdf: true }).length, 1));
+test('baisse de la nuit', () => { const h = [['2026-12-01', 50], ['2026-12-31', 42]]; assert.equal(baisse(h, '2026-12-31'), 8); assert.equal(baisse(h, '2027-01-01'), 0); assert.equal(baisse([['a', 1], ['b', 2]], 'b'), 0); assert.equal(baisse(undefined, 'b'), 0); });
+test('fusion de listes : quantités additionnées, originaux intacts', () => { const a = [[1, 'x', 0, 2]], b = [[1, 'x', 0, 3], [2, 'x', 4, 9]]; assert.deepEqual(fusionner(a, b), [[2, 'x', 4, 9], [1, 'x', 0, 5]]); assert.equal(a[0][3], 2); });

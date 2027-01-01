@@ -22,6 +22,13 @@ export const prixMin = s => s.o.reduce((m, o) => o[1] && o[1] < m ? o[1] : m, In
 export const prixPiece = s => s.p > 20 && isFinite(prixMin(s)) ? prixMin(s) / s.p : Infinity;
 export const remise = s => { const ref = s.o.reduce((m, o) => Math.max(m, o[4] || 0), 0), p = prixMin(s); return ref > p ? 1 - p / ref : 0; };
 
+// Une offre 40 % sous la suivante cache souvent des frais de port, un lot incomplet ou une rupture.
+export const ecartSuspect = s => { const [a, b] = s.o.map(o => o[1]).filter(Boolean).sort((x, y) => x - y); return !!b && a < b * .6; };
+// s.k : coût estimé des pièces à l'unité ; s.vu : prix noté par le visiteur pour un set retiré, qu'aucune boutique suivie ne vend.
+export const gainPieces = s => { const p = isFinite(prixMin(s)) ? prixMin(s) : s.vu; return s.k && p ? p - s.k : -Infinity; };
+// Baisse relevée au dernier passage, en euros.
+export const baisse = (h, date) => h?.length > 1 && h.at(-1)[0] === date ? Math.max(0, h.at(-2)[1] - h.at(-1)[1]) : 0;
+
 export const NIVEAUX = ['', 'Débutant', 'Facile', 'Intermédiaire', 'Avancé', 'Expert'];
 // Estimation d'après le nombre de pièces, l'âge conseillé et la mécanique ; aucune marque ne publie de niveau officiel.
 export function difficulte(s) {
@@ -63,6 +70,7 @@ export function chercher(sets, f = {}) {
     if (f.note && !(s.r >= f.note)) continue;
     if (f.compare && new Set(s.o.filter(o => o[1]).map(o => o[0])).size < 2) continue;
     if (f.promo && remise(s) < 0.05) continue;
+    if (f.pdf && !s.pdf || f.photo && !s.i || f.rentable && !(gainPieces(s) > 0)) continue;
     if (f.age && !(parseFloat(s.g) <= f.age && parseFloat(s.g) >= Math.min(f.age - 4, 10))) continue;
     let score = 0;
     if (mots.length) {
@@ -72,6 +80,7 @@ export function chercher(sets, f = {}) {
       score = mots.reduce((n, m) => n + (s.ref === m ? 20 : 0) + (new RegExp(`\\b${m}`).test(nom) ? 4 : 0), 0);
     }
     if (isFinite(p)) score += 3;
+    if (!s.i && !mots.includes(normaliser(s.ref))) score -= 50; // sans photo : en fin de liste, sauf numéro demandé
     res.push([s, score + s.o.length + (s.r || 0) / 5]);
   }
   const tri = TRIS[f.tri];
@@ -130,6 +139,12 @@ const GENERIQUES = /^(voitures?|car|auto|avions?|bateaux?|navires?|trains?|espac
 
 // Pièces : numéro du fichier qui contient un set, et listes au format de Pick a Brick (200 sortes et 999 exemplaires au maximum).
 export const casier = ref => { let h = 0; for (const c of String(ref)) h = (h * 31 + c.charCodeAt(0)) % 512; return h; };
+// Réunit les listes de plusieurs sets : une ligne par pièce et couleur, quantités additionnées.
+export function fusionner(...listes) {
+  const m = new Map();
+  for (const p of listes.flat()) { const k = `${p[1]}|${p[2]}`, x = m.get(k); if (x) x[3] += p[3]; else m.set(k, [...p]); }
+  return [...m.values()].sort((a, b) => b[3] - a[3]);
+}
 export function listesPab(pieces) {
   const l = pieces.filter(p => p[0]).map(p => `${p[0]},${Math.min(p[3], 999)}`);
   return Array.from({ length: Math.ceil(l.length / 200) }, (_, i) => ['elementId,quantity', ...l.slice(i * 200, i * 200 + 200)].join('\r\n'));

@@ -1,4 +1,4 @@
-// Relève les prix publics des boutiques. Usage : node outils/collecter.mjs [lego|bluebrixx|steingemachtes|alternate|freakware|notices]
+// Relève les prix publics des boutiques. Usage : node outils/collecter.mjs [lego|bluebrixx|steingemachtes|alternate|freakware|notices|pab]
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -139,9 +139,24 @@ async function notices() {
   console.log('notices', Object.keys(connus).length);
 }
 
+// Prix à l'unité de chaque pièce vendue par LEGO Pick a Brick : sert à estimer le coût d'un set en pièces.
+async function pab() {
+  const f = `${dossier}pab.json`, avant = existsSync(f) ? Object.keys(JSON.parse(readFileSync(f, 'utf8')).prix).length : 0, prix = {};
+  for (let n = 1, vus = -1; n < 40 && Object.keys(prix).length > vus; n++) {
+    vus = Object.keys(prix).length;
+    const json = (await page(`https://www.lego.com/fr-fr/pick-and-build/pick-a-brick?perPage=400&page=${n}`)).match(/<script id="__NEXT_DATA__"[^>]*>(.*?)<\/script>/s)?.[1];
+    if (!json) break;
+    (function lire(o) { if (!o || typeof o !== 'object') return; if (/^(Sibling|SearchResultElement)$/.test(o.__typename) && o.price?.formattedValue) prix[o.id] = o.price.formattedValue; Object.values(o).forEach(lire); })(JSON.parse(json));
+  }
+  const n = Object.keys(prix).length;
+  if (!n || n < avant * .5) return console.error('pab', `conservé : ${n} prix lus contre ${avant}`);
+  writeFileSync(f, JSON.stringify({ date: new Date().toISOString().slice(0, 10), prix }).replace(/,"/g, ',\n"'));
+  console.log('pab', n, 'prix de pièces');
+}
+
 const sources = { freakware, lego, bluebrixx, steingemachtes, alternate };
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const choix = process.argv[2] === 'notices' ? [] : process.argv[2] ? [process.argv[2]] : Object.keys(sources);
+  const choix = ['notices', 'pab'].includes(process.argv[2]) ? [] : process.argv[2] ? [process.argv[2]] : Object.keys(sources);
   // Une boutique en panne ou qui refuse garde son dernier relevé : elle ne doit ni bloquer les autres ni vider le site.
   await Promise.all(choix.map(async s => {
     const f = `${dossier}${s}.json`, avant = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).sets.length : 0;
@@ -151,4 +166,5 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.log(s, r.length, 'fiches,', r.filter(x => x.prix).length, 'prix');
   }));
   if (!process.argv[2] || process.argv[2] === 'notices') await notices();
+  if (!process.argv[2] || process.argv[2] === 'pab') await pab().catch(e => console.error('pab conservé :', e.message));
 }
